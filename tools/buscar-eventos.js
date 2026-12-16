@@ -28,7 +28,8 @@ const linea = (ya, fecha, titulo, lugar, extra, link) => console.log(`${ya ? "ya
     if (c.country !== "UY" || vistos.has(e.urlName)) continue; vistos.add(e.urlName);
     if (!PDE.test(`${c.name} ${v.readableAddress} ${v.placeName}`)) continue;
     const loc = new Date(new Date(e.startDate).getTime() - 3 * 3600e3).toISOString().slice(0, 16).replace("T", " ");   // hora de Uruguay
-    linea(cargados.includes(e.urlName), loc, e.name, `${v.placeName}, ${v.readableAddress}`, "", `https://venti.live/evento/${e.urlName}`);
+    if (loc.slice(0, 10) < HOY) continue;                                         // ya pasó
+    linea(cargados.includes(e.urlName), loc, e.name, `${v.placeName}, ${v.readableAddress}`, v.latitude ? `geo ${v.latitude},${v.longitude}` : "", `https://venti.live/evento/${e.urlName}`);
   }
 
   console.log("\n=== Entraste");
@@ -53,8 +54,23 @@ const linea = (ya, fecha, titulo, lugar, extra, link) => console.log(`${ya ? "ya
     const d = (t.match(/startAt:"([^"]+)"/) || [])[1] || "?";
     const v = t.match(/name:"([^"]{0,60})",address:"([^"]*)",region:"([^"]*)"/);
     if (!v || !PDE.test(v.join(" ")) || /congreso|jornada|simposio/i.test(s)) continue;
+    if (d !== "?" && d.slice(0, 10) < HOY) continue;                              // ya pasó
     const titulo = ((t.match(/<title>([^<|]+)/) || [])[1] || s).trim();
-    linea(cargados.includes(s.slice(3)), d.slice(0, 16), titulo, `${v[1]}, ${v[2]}, ${v[3]}`, "", "https://www.cobraticket.uy" + s);
+    const num = (s.match(/-(\d{5,})$/) || [])[1];                                  // CobraTicket cambia el nombre del link, no el número
+    const ya = cargados.includes(s.slice(3)) || Boolean(num && new RegExp(`cobraticket\\.uy/e/[a-z0-9-]*-${num}\\b`).test(cargados));
+    /* Datos para cargarlo: precio en venta (API de la ticketera), edad, coordenadas y póster */
+    const id = (t.match(/id:"([0-9a-f-]{36})"/) || [])[1];
+    let precio = "";
+    if (id && !ya) {
+      try {
+        const j = JSON.parse(await get(`https://checkout-2z7xjfwtna-uc.a.run.app/purchasableItems?eventId=${id}&producerId=null`));
+        const it = (j.purchasableItems || []).flatMap(g => g.items || []).filter(i => i.type === "TICKET" && !i.hidden && !i.soldOut && !i.commingSoon && i.price > 0);
+        if (it.length) { const m = it.reduce((a, b) => (b.price < a.price ? b : a)); precio = `${m.currencySymbol} ${m.price}`; }
+      } catch (_) {}
+    }
+    const edad = (t.match(/minAge:(\d+)/) || [])[1], geo = (t.match(/destination=(-?[\d.]+,-?[\d.]+)/) || [])[1], img = (t.match(/og:image" content="([^"]+)"/) || [])[1];
+    const extra = ya ? "" : [precio && `desde ${precio}`, edad && `+${edad}`, geo && `geo ${geo}`, img && `póster ${img}`].filter(Boolean).join(" · ");
+    linea(ya, d.slice(0, 16), titulo, `${v[1]}, ${v[2]}, ${v[3]}`, extra, "https://www.cobraticket.uy" + s);
   }
 
   console.log("\n=== RedTickets");

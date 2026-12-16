@@ -1,5 +1,6 @@
 # Páginas de eventos: arma eventospde.com/evento/<id>/ y el sitemap con tools/build-eventos.js.
-# Corre sola cuando cambia data.js (o el resto de lo que usa) y todos los días a las 6:15 de Uruguay,
+# Corre sola cuando cambia data.js (o el resto de lo que usa) y todos los días a las 6:15 de Uruguay.
+# Antes pone al día los precios de Venti, CobraTicket y Entraste en data.js (tools/precios.js),
 # así los eventos vencidos dejan de tener página (y su foto se borra a los 3 días). Sube el resultado a main y pide a GitHub Pages que publique.
 name: Páginas de eventos
 
@@ -36,6 +37,10 @@ jobs:
         with:
           node-version: 22
 
+      - name: Poner al día los precios (Venti, CobraTicket y Entraste)
+        if: github.event_name != 'push'
+        run: node tools/precios.js --write || true
+
       - name: Armar páginas y sitemap
         run: node tools/build-eventos.js
 
@@ -43,12 +48,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A evento agenda sitemap.xml img/eventos
+          git add -A evento agenda sitemap.xml img/eventos js/data.js
           if git diff --cached --quiet; then
             echo "Sin cambios en las páginas."
             exit 0
           fi
-          git commit -m "Páginas y fotos de eventos al día"
+          git commit -m "Páginas, fotos y precios de eventos al día"
           git pull --rebase origin main
           git push origin HEAD:main
           curl -sS -X POST \

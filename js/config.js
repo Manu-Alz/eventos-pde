@@ -79,7 +79,8 @@ const VENUES = {
   "Pueblo Garzón":          [-34.59303, -54.54548],  // OpenStreetMap
   "Serena Hotel":           [-34.91990, -54.97168],  // Café del Mar, Parada 24 de Playa Mansa (el dato es de CobraTicket)
   "Club Defensor":          [-34.91663, -54.94102],  // Bulevar Artigas y H. de Balzac, Maldonado (el dato es de CobraTicket)
-  "Lobos Rugby Club":       [-34.91809, -54.93828]   // Maldonado (el dato es de Entraste)
+  "Lobos Rugby Club":       [-34.91809, -54.93828],  // Maldonado (el dato es de Entraste)
+  "Giros":                  [-34.90634, -54.96374]   // Ventura Alegre 1026, Maldonado (el dato es de CobraTicket)
 };
 
 /* ============ 2c. Alojamientos con convenio (catálogo de "Armar plan") ============

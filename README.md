@@ -14,6 +14,7 @@ Desde noviembre de 2026 la web trabaja sola. **Lo único que hay que hacer es co
 - **Herramientas:**
   - `node tools/buscar-eventos.js` busca eventos nuevos.
   - `node tools/revisar-eventos.js --links` revisa que todo esté en orden.
+  - `node tools/precios.js` muestra qué precio cambió en Venti, CobraTicket y Entraste (`--write` lo cambia en `data.js`). El robot de GitHub lo corre solo todos los días.
   - `node tools/servir.js` levanta la web en tu compu, en http://localhost:8765.
 
 Las cotizaciones de traslados, los alojamientos con aliados y el cobro por día de publicación quedaron apagados. El código sigue ahí: con `CONFIG.gestion: true` vuelve el plan con cotizaciones, y lo de abajo sobre traslados, aliados, Mercado Pago y planes queda como referencia.
@@ -97,7 +98,7 @@ Para aparecer cuando alguien busca "eventos en Punta del Este", "fiestas en Punt
 
 Un evento no está "cargado" hasta que se cumplen todos los pasos. Es la misma lista que `CLAUDE.md`, con lo aprendido en cada carga.
 
-1. **Buscar.** Corré `node tools/buscar-eventos.js`. Recorre Venti, Entraste, CobraTicket y RedTickets y marca con **NUEVO** lo que todavía no está en `data.js`. Después mirá a mano:
+1. **Buscar.** Corré `node tools/buscar-eventos.js`. Recorre Venti, Entraste, CobraTicket y RedTickets y marca con **NUEVO** lo que todavía no está en `data.js` (salta los que ya pasaron). En CobraTicket ya te trae el precio en venta, la edad, las coordenadas y el link del póster, y reconoce un evento ya cargado aunque le hayan cambiado el nombre al link (se fija en el número del final). Después mirá a mano:
    - **Passline**, en el navegador, porque bloquea a los programas;
    - las agendas de **Urubus**, **Modo Punta**, **Cadena del Mar**, el **Centro de Convenciones** y **Conciertos del Este**. La página de verano de Modo Punta ("Events in Punta del Este, Summer") trae el link de venta de cada fiesta: así aparecieron las de **Mi Entrada** (Punta Verano), que el buscador no recorre.
    Un "NUEVO" puede ser el mismo evento vendido en otra ticketera: fijate por el título antes de cargarlo dos veces.
@@ -132,7 +133,7 @@ Un evento no está "cargado" hasta que se cumplen todos los pasos. Es la misma l
     - **Planilla de RRPP:** la productora de cada fiesta nueva va en `_rrpp/contactos-rrpp.xlsx`. Esa carpeta no se sube a git.
     - **README.md:** se actualiza si cambia cómo funciona algo.
 11. **Subir y controlar:** `git pull --rebase`, commit y push. Después confirmá en eventospde.com que la página nueva da 200 y que se sirve el `?v=` nuevo.
-12. **Precios de lo ya cargado:** cada tanto revisá los precios en venta de los eventos que ya están, porque los lotes cambian (Entraste, Venti y RedTickets).
+12. **Precios de lo ya cargado:** se ponen al día solos. Todos los días el robot de GitHub corre `tools/precios.js --write`, que lee el lote más barato en venta de Venti (en USD o pesos uruguayos, nunca argentinos), CobraTicket y Entraste (sin canjes a 0 ni lotes de socios) y lo cambia en `data.js`. Si un evento se agota, deja el precio que tenía: cambialo a mano por `"Agotado"`. Los de Passline, GETIN, Ingresse, RedTickets y Mi Entrada siguen a mano.
 
 ## Qué hace la web sola
 
@@ -150,7 +151,7 @@ Un evento no está "cargado" hasta que se cumplen todos los pasos. Es la misma l
 ## Página propia de cada evento (SEO)
 
 - Cada evento vigente tiene su página: `eventospde.com/evento/<nombre-fecha>/` (HTML completo, con póster, datos para Google y botones). Al compartirla en WhatsApp o Instagram se ve el póster.
-- **No se hacen a mano.** Las arma GitHub solo (`.github/workflows/eventos.yml` → `tools/build-eventos.js` → `tools/paginas.js`) cada vez que cambia `js/data.js`, y todos los días a las 6:15 para borrar las de eventos vencidos. También rehace `sitemap.xml` (no editarlo a mano).
+- **No se hacen a mano.** Las arma GitHub solo (`.github/workflows/eventos.yml` → `tools/build-eventos.js` → `tools/paginas.js`) cada vez que cambia `js/data.js`, y todos los días a las 6:15 para borrar las de eventos vencidos. En la corrida diaria, antes, pone al día los precios (`tools/precios.js`) y sube también `js/data.js`. También rehace `sitemap.xml` (no editarlo a mano).
 - **Para verlas en tu compu antes de subir** (por ejemplo con Live Server): un evento nuevo no tiene página hasta que GitHub la arma, así que su link da "Cannot GET". Para armarlas a mano hace falta Node: `node tools/build-eventos.js` (rehace todas las páginas y el sitemap, igual que GitHub). Si no tenés Node, subí el cambio y esperá uno o dos minutos.
 - **Fotos de eventos vencidos:** el mismo robot borra de `img/eventos/` la foto de cada evento que terminó hace más de 3 días (solo si ningún evento vigente la usa; una foto que todavía no está en `data.js` no se toca). El evento puede quedar en `data.js`: la web ya no lo muestra.
 - Como el robot sube esos cambios a `main`, antes de subir algo desde tu compu hacé **`git pull`** (o "Fetch/Pull" en GitHub Desktop).

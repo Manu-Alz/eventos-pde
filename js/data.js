@@ -81,7 +81,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:00",
     place: "Open Park, El Placer",
     desc: "Marco Carola, el DJ italiano fundador de Music On, toca b2b con Dennis Cruz en Open Park, con Mau P, Frank Storm y Anto Zagu. Tech house de pista para abrir enero con una de las marcas más reconocidas del club.",
-    tickets: "https://entraste.com/evento/music-on-pde-2027", price: "Desde USD 65",
+    tickets: "https://entraste.com/evento/music-on-pde-2027", price: "Desde USD 70",
     photo: "music-on-open-park.webp",
     portada: true
   },
@@ -107,7 +107,7 @@ const EV = [
     title: "Nick Warren + Sébastien Léger",
     cat: "Fiestas", date: "2026-12-27", time: "19:00",
     place: "Narbona Wine Lodge, Punta del Este",
-    tickets: "https://venti.live/evento/MY-TRIBE-Opening-You-Are-My-Tribe", price: "Desde USD 70",
+    tickets: "https://venti.live/evento/MY-TRIBE-Opening-You-Are-My-Tribe", price: "Desde USD 85",
     desc: "My Tribe en Narbona Wine Lodge, desde las 19:00: Nick Warren, leyenda del progressive house británico (Way Out West), junto al francés Sébastien Léger, ffiña y Jero Rosella. Música para el atardecer y para seguir de largo.",
     photo: "nick-warren-narbona.webp"
   },
@@ -116,7 +116,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-28", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Primera fecha de Blavicio en Open Park esta temporada: una noche de música electrónica bajo la carpa de El Placer, junto al puente de La Barra. Entradas en Entraste; la grilla se confirma con la organización.",
-    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 30",
+    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 45",
     photo: "blavicio-open-park.webp"
   },
   {
@@ -132,7 +132,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-30", time: "18:00",
     place: "Ruta 104 km 3,5, Manantiales",
     desc: "Corona Sunset vuelve a Manantiales: música al atardecer desde las 18:00, con la mejor hora de luz de la costa. Line-up a confirmar.",
-    tickets: "https://app.entraste.com/events/corona-sunset", price: "Desde USD 45",
+    tickets: "https://app.entraste.com/events/corona-sunset", price: "Desde USD 60",
     photo: "corona-sunset-manantiales.webp"
   },
   {
@@ -163,7 +163,7 @@ const EV = [
     title: "Blavicio en Open Park (2.ª fecha)",
     cat: "Fiestas", date: "2027-01-05", time: "23:59",
     place: "Open Park, El Placer",
-    tickets: "https://app.entraste.com/events/blavicio-5-de-enero", price: "Desde USD 49",
+    tickets: "https://app.entraste.com/events/blavicio-5-de-enero", price: "Desde USD 65",
     desc: "Segunda fecha de Blavicio en Open Park esta temporada, bajo la carpa de El Placer, junto al puente de La Barra. Entradas en Entraste.",
     photo: "blavicio-open-park.webp"
   },
@@ -171,7 +171,7 @@ const EV = [
     title: "Chris Stussy en Open Park",
     cat: "Fiestas", date: "2027-01-09", time: "23:00",
     place: "Open Park, El Placer",
-    tickets: "https://app.entraste.com/events/key-presenta-chris-stassy", price: "Desde USD 30",
+    tickets: "https://app.entraste.com/events/key-presenta-chris-stassy", price: "Desde USD 38",
     desc: "Chris Stussy, el productor holandés del sello Up The Stuss, trae su house cálido y de groove a Open Park. Una noche de enero para bailar.",
     photo: "chris-stussy-open-park.webp"
   },
@@ -179,7 +179,7 @@ const EV = [
     title: "Colyn en Playa Brava",
     cat: "Fiestas", date: "2026-12-27", time: "21:00",
     place: "Roll & Rock Beach House, Parada 8, Playa Brava",
-    tickets: "https://venti.live/evento/colyn-27-de-diciembre-en-pde", price: "Desde USD 30",
+    tickets: "https://venti.live/evento/colyn-27-de-diciembre-en-pde", price: "Desde USD 40",
     desc: "Colyn, uno de los nombres que más suena en el melodic techno actual, toca frente al mar en Roll & Rock Beach House (Parada 8, Playa Brava) junto a Belu Clavero y BIØY. Música al aire libre desde las 21:00.",
     photo: "colyn-playa-brava.webp"
   },
@@ -195,7 +195,7 @@ const EV = [
     title: "Pasan Cosas en Narbona",
     cat: "Fiestas", date: "2026-12-29", time: "19:00",
     place: "Narbona Wine Lodge, Punta del Este",
-    tickets: "https://venti.live/evento/MY-TRIBE-Pasan-Cosas", price: "Desde USD 50",
+    tickets: "https://venti.live/evento/MY-TRIBE-Pasan-Cosas", price: "Desde USD 60",
     desc: "My Tribe presenta Pasan Cosas en Narbona Wine Lodge: una tarde-noche de música electrónica entre viñedos, desde las 19:00.",
     photo: "pasan-cosas-narbona.webp"
   },
@@ -219,7 +219,7 @@ const EV = [
     title: "You Are My Tribe",
     cat: "Fiestas", date: "2027-01-08", time: "19:00",
     place: "Narbona Wine Lodge, Punta del Este",
-    tickets: "https://venti.live/evento/MY-TRIBE-Closing-you-are-my-tribe-closing", price: "Desde USD 40",
+    tickets: "https://venti.live/evento/MY-TRIBE-Closing-you-are-my-tribe-closing", price: "Desde USD 60",
     desc: "My Tribe vuelve a Narbona Wine Lodge con una nueva fecha de la serie: música electrónica y tarde al aire libre desde las 19:00. Line-up a confirmar.",
     photo: "you-are-my-tribe-narbona.webp"
   },
@@ -333,7 +333,7 @@ const EV = [
     title: "Volvé Mi Negra",
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
-    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 25",
+    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 65",
     desc: "Volvé Mi Negra, sábado 2 de enero en El Bosque (Ruta 10 km 169): noche de fiesta de verano en Punta del Este. Entradas en Entraste.",
     contact: "https://instagram.com/volveminegra",
     photo: "volve-mi-negra-pde.webp"
@@ -342,7 +342,7 @@ const EV = [
     title: "Argy",
     cat: "Fiestas", date: "2027-01-15", time: "23:00",
     place: "Open Park, El Placer",
-    tickets: "https://app.entraste.com/events/key-presenta-argy", price: "Desde USD 35",
+    tickets: "https://app.entraste.com/events/key-presenta-argy", price: "Desde USD 40",
     desc: "Argy en Open Park: una noche de música electrónica bajo la carpa de El Placer, junto al puente de La Barra.",
     contact: "https://instagram.com/argy",
     photo: "argy-open-park.webp"
@@ -411,7 +411,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "La Barra, Punta del Este",
     desc: "Box recibe el 2027 en La Barra con open bar. Hay entradas generales y VIP Standing.",
-    tickets: "https://app.entraste.com/events/box-nye-2027", price: "Desde USD 130",
+    tickets: "https://app.entraste.com/events/box-nye-2027", price: "Desde USD 140",
     photo: "box-nye-la-barra.webp"
   },
   {
@@ -459,7 +459,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-03", time: "22:00",
     place: "Medellín Polo Club, Ruta 10 km 176 (Punta del Este)",
     desc: "Flow, la marca del DJ holandés Franky Rizardo, llega por primera vez a Punta del Este, en La Pista de Medellín. Suma residencias en Fabric London y Pacha Ibiza y escenario propio en Tomorrowland. Ingreso hasta las 4:00, solo mayores de 18.",
-    tickets: "https://venti.live/evento/PM-Pres-LISTEN-TO-FLOW-FRANKY-RIZARDO", price: "Desde USD 75",
+    tickets: "https://venti.live/evento/PM-Pres-LISTEN-TO-FLOW-FRANKY-RIZARDO", price: "Desde USD 90",
     photo: "franky-rizardo-polo-medellin.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -500,7 +500,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-27", time: "23:59",
     place: "OAK, Punta del Este",
     desc: "Under Rail arranca el verano en OAK con el dúo italiano Elbio & Denis (tech house, minimal y groove), más Cipolla & Myla y Otto.",
-    tickets: "https://venti.live/evento/under-rail-punta-del-este-27-12", price: "Desde USD 30",
+    tickets: "https://venti.live/evento/under-rail-punta-del-este-27-12", price: "Desde USD 40",
     photo: "under-rail-oak.webp"
   },
   {
@@ -508,7 +508,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:00",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Bonaire vuelve a Aguaverde Wine Lodge con Pabels, Dobao, Juna, Pato Mallet, Loïc, Signo, Rockets e Isabella. Para mayores de 23.",
-    tickets: "https://venti.live/evento/bonaire-punta-del-este-2027", price: "Desde USD 80",
+    tickets: "https://venti.live/evento/bonaire-punta-del-este-2027", price: "Desde USD 100",
     photo: "bonaire-aguaverde.webp"
   },
   {
@@ -516,7 +516,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-05", time: "23:30",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Quinta edición de la fiesta de Meller, con barra libre toda la noche y hasta las 6:00. Entradas Silver (+25) y Club (+28); el lugar se anuncia más cerca de la fecha.",
-    tickets: "https://www.cobraticket.uy/e/meller-open-bar-50127-468751", price: "Desde USD 105",
+    tickets: "https://www.cobraticket.uy/e/meller-open-bar-50127-468751", price: "Desde USD 110",
     contact: "https://melleruruguay.com/pages/open-bar",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "meller-open-bar-pde.webp"
@@ -526,7 +526,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-06", time: "23:59",
     place: "Open Park, Punta del Este",
     desc: "La fiesta Bresh, nacida en Buenos Aires, llega a Open Park de la mano de Piano Piano. Entradas General y VIP (+23).",
-    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 30",
+    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 50",
     photo: "bresh-open-park.webp"
   },
   {
@@ -584,7 +584,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Collage Universe recibe el 2027 en Aguaverde Wine Lodge con Sibil b2b Mayell y Tomas Station b3b Gulp b3b Momo Trosman. Entradas limitadas.",
-    tickets: "https://venti.live/evento/s31-12-2026-collage-nye-aguaverde-wine-lodge", price: "Desde USD 84",
+    tickets: "https://venti.live/evento/s31-12-2026-collage-nye-aguaverde-wine-lodge", price: "Desde USD 100",
     contact: "https://instagram.com/collage_universe_",
     photo: "collage-nye-aguaverde.webp"
   },
@@ -610,7 +610,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-05", time: "19:00",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Collage y el sello Yoyaku presentan Heart Chakra en Aguaverde Wine Lodge, con Satoshi Tomiie, Nicola Cruz y Sonja Moonear, entre otros.",
-    tickets: "https://venti.live/evento/s05-01-2027-heart-chakra-hosted-by-yoyaku-aguaverde-wine-lodge", price: "Desde USD 40",
+    tickets: "https://venti.live/evento/s05-01-2027-heart-chakra-hosted-by-yoyaku-aguaverde-wine-lodge", price: "Desde USD 48",
     contact: "https://instagram.com/collage_universe_",
     photo: "heart-chakra-aguaverde.webp"
   },
@@ -632,11 +632,11 @@ const EV = [
     photo: "festivalona-ferona.webp"
   },
   {
-    title: "Somos Phone Tec",
+    title: "SOMOS Phonetec + Limonada",
     cat: "Fiestas", date: "2027-01-07", time: "23:59",
     place: "Ruta 104, La Barra",
     desc: "Fiesta con canilla libre y dos pistas, cachengue y electrónica, hasta las 6:00. Sector General +21 y VIP +25.",
-    tickets: "https://www.cobraticket.uy/e/somos-phonetec-915720", price: "Desde USD 90",
+    tickets: "https://www.cobraticket.uy/e/somos-phonetec-limonada-915720", price: "Desde USD 90",
     geo: [-34.87083, -54.81942],
     map: "https://www.google.com/maps/search/?api=1&query=-34.87083,-54.81942",
     photo: "somos-phonetec-ruta-104.webp"
@@ -646,7 +646,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-15", time: "23:30",
     place: "Narbona, Camino de la Vid, Punta del Este",
     desc: "La fiesta Croqueta vuelve a Narbona hasta que salga el sol. General +25 y VIP +29.",
-    tickets: "https://www.cobraticket.uy/e/croqueta-join-the-experience-590567", price: "Desde USD 35",
+    tickets: "https://www.cobraticket.uy/e/croqueta-join-the-experience-590567", price: "Desde USD 40",
     photo: "croqueta-narbona.webp"
   },
   {
@@ -671,7 +671,7 @@ const EV = [
     title: "Pimienta",
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "Punta del Este (lugar a confirmar)",
-    desc: "Fiesta Pimienta, con Bocaenboca y Brothers, de 23:59 a 5:00. Para mayores de 27; el lugar se anuncia más cerca de la fecha.",
+    desc: "Fiesta Pimienta, con Bocaenboca y Brothers, de 23:59 a 5:00. Para mayores de 25; el lugar se anuncia más cerca de la fecha.",
     tickets: "https://app.entraste.com/events/pimienta-0301", price: "Desde USD 40",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "pimienta-pde.webp"
@@ -686,10 +686,10 @@ const EV = [
   },
   {
     title: "Exodus",
-    cat: "Fiestas", date: "2027-01-08", time: "23:59",
+    cat: "Fiestas", date: "2027-01-08", time: "23:00",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Exodus, con barra libre y dos pistas: Mr. Koolt, Dobao b2b Nebula Estudio y Franretta b2b Sirio en una, y Mati Galli, Tomi Álvarez M y Johnny Terra en la otra. General +21, VIP +25 y VIP OG's +35.",
-    tickets: "https://app.entraste.com/events/exodus", price: "Desde $ 4.300",
+    tickets: "https://app.entraste.com/events/exodus", price: "Desde $ 4.750",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "exodus-pde.webp"
   },
@@ -716,7 +716,7 @@ const EV = [
     cat: "Música en vivo", date: "2026-12-18", time: "22:00",
     place: "Club Defensor, Bulevar Artigas y H. de Balzac, Maldonado",
     desc: "Plagio cierra el año con su última fiesta en Maldonado. Abre la noche Desintoxicados (tributo a Pity), con feria y barras de comida y bebida. Para mayores de 18.",
-    tickets: "https://www.cobraticket.uy/e/plagio-la-fiesta-final-385557", price: "Desde $ 700",
+    tickets: "https://www.cobraticket.uy/e/plagio-la-fiesta-final-385557", price: "Desde $ 450",
     photo: "plagio-defensor-maldonado.webp"
   },
   {
@@ -724,7 +724,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-25", time: "01:00",
     place: "Lobos Rugby Club, Maldonado",
     desc: "La fiesta de Navidad con barra libre: arranca a la 1:00 de la noche del 24 y sigue hasta las 6:00. General +18, VIP +22 y VIP Backstage +26.",
-    tickets: "https://app.entraste.com/events/navidat-2026", price: "Desde $ 3.800",
+    tickets: "https://app.entraste.com/events/navidat-2026", price: "Desde $ 4.200",
     photo: "navidat-lobos-rugby.webp"
   },
   {
@@ -732,7 +732,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-27", time: "23:59",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Roots, una fiesta nueva de Brothers para el verano 2027. General +22 y VIP Standing +25; el lugar se anuncia más cerca de la fecha.",
-    tickets: "https://app.entraste.com/events/roots", price: "Desde USD 30",
+    tickets: "https://app.entraste.com/events/roots", price: "Agotado",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "roots-pde.webp"
   },
@@ -741,7 +741,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-28", time: "22:00",
     place: "La Pista, Medellín Polo Club",
     desc: "La Juanita trae a Innellea, con Chapa & Castelo, Bob Tosh y This & That, de 22:00 a 6:00 (se entra hasta las 4:00). Para mayores de 18.",
-    tickets: "https://venti.live/evento/LajuanitaPuntadelEste", price: "Desde USD 48",
+    tickets: "https://venti.live/evento/LajuanitaPuntadelEste", price: "Desde USD 60",
     photo: "la-juanita-innellea-polo-medellin.webp"
   },
   {
@@ -784,7 +784,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-06", time: "22:00",
     place: "Aguaverde Wine Lodge, La Barra",
     desc: "Space is a Dream presenta The Dream, con Quartino y artistas invitados: la entrada incluye barra libre, experiencia gastronómica y valet parking.",
-    tickets: "https://app.entraste.com/events/spaces-is-a-dream-2027", price: "Desde USD 200",
+    tickets: "https://app.entraste.com/events/spaces-is-a-dream-2027", price: "Desde USD 225",
     photo: "space-is-a-dream-aguaverde.webp"
   },
   {
@@ -826,7 +826,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-01", time: "23:59",
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Clarita y Alegría juntan a Uruguay y Argentina en la primera fiesta del 2027, en OAK Lotus. Para mayores de 15.",
-    tickets: "https://www.cobraticket.uy/e/la-fiesta-del-verano-clarita-x-alegria-610676", price: "Desde USD 25",
+    tickets: "https://www.cobraticket.uy/e/la-fiesta-del-verano-clarita-x-alegria-610676", price: "Desde USD 30",
     photo: "fiesta-del-verano-oak.webp"
   },
   {
@@ -836,5 +836,205 @@ const EV = [
     desc: "Pixel, la fiesta de Brothers con barra libre, vuelve a la Ruta 104. General +19, VIP +21 y Backstage +23.",
     tickets: "https://app.entraste.com/events/pixel", price: "Desde USD 70",
     photo: "pixel-ruta-104.webp"
+  },
+  /* Cargados el 16/12 (fuentes: CobraTicket y Venti) */
+  {
+    title: "OAK Navidad by Spot",
+    cat: "Fiestas",
+    date: "2026-12-24",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Fiesta de Navidad de Spot en OAK Lotus, hasta las 6:00. Para mayores de 21.",
+    tickets: "https://www.cobraticket.uy/e/oak-navidad-by-spot-748734",
+    price: "Desde USD 20",
+    photo: "oak-navidad-spot.webp"
+  },
+  {
+    title: "Sunset Makara",
+    cat: "Fiestas",
+    date: "2026-12-26",
+    time: "18:00",
+    place: "Café del Mar, Serena Hotel, Parada 24, Playa Mansa",
+    desc: "Sunset de Makara frente al mar en Café del Mar: techengue, house y cachengue hasta la 1:00. Código de vestimenta: blanco o dorado. Para mayores de 24.",
+    tickets: "https://www.cobraticket.uy/e/sunset-makara-854622",
+    price: "Desde $ 590",
+    photo: "sunset-makara-navidad.webp"
+  },
+  {
+    title: "Chole Giannotti en Giros",
+    cat: "Música en vivo",
+    date: "2026-12-26",
+    time: "21:00",
+    place: "Giros, Ventura Alegre 1026, Maldonado",
+    desc: "Chole Giannotti, cantante y fundador de Abuela Coca, repasa toda su discografía y canciones de otros. Para mayores de 18.",
+    tickets: "https://www.cobraticket.uy/e/chole-en-maldonado-giros-847337",
+    price: "Desde $ 500",
+    photo: "chole-giros-maldonado.webp"
+  },
+  {
+    title: "Picheo 808",
+    cat: "Fiestas",
+    date: "2026-12-26",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Fiesta Picheo 808 en OAK Lotus, hasta las 6:00. Para mayores de 20.",
+    tickets: "https://www.cobraticket.uy/e/picheo-808-131125",
+    price: "Desde USD 20",
+    photo: "picheo-808-oak-2612.webp"
+  },
+  {
+    title: "Jazmín",
+    cat: "Fiestas",
+    date: "2026-12-28",
+    time: "23:50",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "La última fiesta del año en La Barra, de Core Sound, Alegría y Clarita, hasta las 5:00. Para mayores de 15.",
+    tickets: "https://www.cobraticket.uy/e/jazmin-710943",
+    price: "Desde USD 30",
+    photo: "jazmin-oak.webp"
+  },
+  {
+    title: "Narciso en Ferona",
+    cat: "Música en vivo",
+    date: "2026-12-28",
+    time: "21:00",
+    place: "Ferona Club Social, calle Albatros, La Juanita",
+    desc: "Narciso, una banda joven de Rosario con el rock de los 60 en la sangre (Los Gatos, Sandro, The Doors), toca en Ferona.",
+    tickets: "https://venti.live/evento/narciso-en-ferona-28-12",
+    price: "Desde USD 20",
+    photo: "narciso-ferona.webp"
+  },
+  {
+    title: "Daltónica en Ferona",
+    cat: "Música en vivo",
+    date: "2026-12-29",
+    time: "21:00",
+    place: "Ferona Club Social, calle Albatros, La Juanita",
+    desc: "La banda Daltónica toca en vivo en Ferona, La Juanita.",
+    tickets: "https://venti.live/evento/daltonica",
+    price: "Desde USD 20",
+    photo: "daltonica-ferona.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
+  },
+  {
+    title: "Club House PDE",
+    cat: "Fiestas",
+    date: "2027-01-01",
+    time: "23:59",
+    place: "Playa Montoya, La Barra",
+    desc: "Una fiesta en casa para arrancar el año entre amigos en Montoya, hasta las 5:00. Para mayores de 16.",
+    tickets: "https://www.cobraticket.uy/e/club-house-pde-458596",
+    price: "Desde $ 800",
+    photo: "club-house-montoya.webp"
+  },
+  {
+    title: "Loka Open Summer",
+    cat: "Fiestas",
+    date: "2027-01-02",
+    time: "23:50",
+    place: "Rambla General Artigas 652, Punta del Este",
+    desc: "Fiesta Loka Open Summer sobre la rambla de la Península, hasta las 6:00. Para mayores de 18.",
+    tickets: "https://www.cobraticket.uy/e/loka-open-summer-712712",
+    price: "Desde USD 10",
+    photo: "loka-open-summer.webp"
+  },
+  {
+    title: "Picheo 808",
+    cat: "Fiestas",
+    date: "2027-01-02",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Fiesta Picheo 808 en OAK Lotus, hasta las 6:00. Para mayores de 20.",
+    tickets: "https://www.cobraticket.uy/e/picheo-808-994585",
+    price: "Desde USD 20",
+    photo: "picheo-808-oak-0201.webp"
+  },
+  {
+    title: "Tinto",
+    cat: "Fiestas",
+    date: "2027-01-04",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Fiesta Tinto en OAK Lotus, hasta las 6:00. Para mayores de 20.",
+    tickets: "https://www.cobraticket.uy/e/tinto-594907",
+    price: "Desde USD 20",
+    photo: "tinto-oak.webp"
+  },
+  {
+    title: "El Cielo",
+    cat: "Fiestas",
+    date: "2027-01-05",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "El Cielo, verano 2027 en OAK Lotus, con Fer De Leo, Sebas Castro y Pedro Belguy, hasta las 6:00.",
+    tickets: "https://www.cobraticket.uy/e/el-cielo-925253",
+    price: "Desde USD 30",
+    photo: "el-cielo-oak.webp"
+  },
+  {
+    title: "Bardo",
+    cat: "Fiestas",
+    date: "2027-01-07",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Fiesta Bardo en OAK Lotus, hasta las 6:00. Para mayores de 20.",
+    tickets: "https://www.cobraticket.uy/e/bardo-475995",
+    price: "Desde USD 20",
+    photo: "bardo-oak.webp"
+  },
+  {
+    title: "Collage meets Resolute",
+    cat: "Fiestas",
+    date: "2027-01-08",
+    time: "20:00",
+    place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
+    desc: "Collage cierra la temporada con Resolute, por primera vez en Punta: Ricardo Villalobos, Kenny Larkin, Cassy, Tania Vulcano, Konstantin y Pabels.",
+    tickets: "https://venti.live/evento/s08-01-2027-collage-meets-resolute",
+    price: "Desde USD 40",
+    contact: "https://instagram.com/collage_universe_",
+    photo: "collage-resolute-aguaverde.webp"
+  },
+  {
+    title: "Picheo 808",
+    cat: "Fiestas",
+    date: "2027-01-08",
+    time: "23:59",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Fiesta Picheo 808 en OAK Lotus, hasta las 6:00. Para mayores de 20.",
+    tickets: "https://www.cobraticket.uy/e/picheo-808-371046",
+    price: "Desde USD 20",
+    photo: "picheo-808-oak-0801.webp"
+  },
+  {
+    title: "Clarita x Alegría: Vol. II",
+    cat: "Fiestas",
+    date: "2027-01-11",
+    time: "23:50",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Clarita y Alegría vuelven a juntar a Uruguay y Argentina en OAK Lotus. Para mayores de 15.",
+    tickets: "https://www.cobraticket.uy/e/clarita-x-alegria-vol-ii-094028",
+    price: "Desde USD 20",
+    photo: "clarita-alegria-vol-ii-oak.webp"
+  },
+  {
+    title: "Jazmín: Vol. II",
+    cat: "Fiestas",
+    date: "2027-01-18",
+    time: "23:50",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "Segunda fecha de Jazmín en OAK Lotus, hasta las 4:00. Para mayores de 15.",
+    tickets: "https://www.cobraticket.uy/e/jazmin-vol-ii-678528",
+    price: "Desde USD 25",
+    photo: "jazmin-vol-ii-oak.webp"
+  },
+  {
+    title: "La TM +35",
+    cat: "Fiestas",
+    date: "2027-01-23",
+    time: "23:00",
+    place: "OAK Lotus La Barra, Ruta 10, La Barra",
+    desc: "La TM para mayores de 35 en OAK Lotus, hasta las 5:00.",
+    tickets: "https://www.cobraticket.uy/e/latm-35-885311",
+    price: "Desde USD 50",
+    photo: "latm-35-oak.webp"
   }
 ];
