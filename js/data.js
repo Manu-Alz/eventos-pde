@@ -716,7 +716,7 @@ const EV = [
     cat: "Música en vivo", date: "2026-12-18", time: "22:00",
     place: "Club Defensor, Bulevar Artigas y H. de Balzac, Maldonado",
     desc: "Plagio cierra el año con su última fiesta en Maldonado. Abre la noche Desintoxicados (tributo a Pity), con feria y barras de comida y bebida. Para mayores de 18.",
-    tickets: "https://www.cobraticket.uy/e/plagio-la-fiesta-final-385557", price: "Desde $ 450",
+    tickets: "https://www.cobraticket.uy/e/plagio-la-fiesta-final-385557", price: "Desde $ 550",
     photo: "plagio-defensor-maldonado.webp"
   },
   {
@@ -846,7 +846,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Fiesta de Navidad de Spot en OAK Lotus, hasta las 6:00. Para mayores de 21.",
     tickets: "https://www.cobraticket.uy/e/oak-navidad-by-spot-748734",
-    price: "Desde USD 20",
+    price: "Desde USD 25",
     photo: "oak-navidad-spot.webp"
   },
   {
