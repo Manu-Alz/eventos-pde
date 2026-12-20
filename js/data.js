@@ -155,7 +155,7 @@ const EV = [
     title: "Miss Monique y Juan Hansen en Open Park",
     cat: "Fiestas", date: "2027-01-04", time: "23:00",
     place: "Open Park, El Placer",
-    tickets: "https://app.entraste.com/events/miss-monique-pde-2027", price: "Desde USD 50",
+    tickets: "https://app.entraste.com/events/miss-monique-pde-2027", price: "Desde USD 60",
     desc: "Miss Monique, la DJ ucraniana referente del progressive house y el melodic techno, comparte noche con Juan Hansen en la carpa de Open Park.",
     photo: "miss-monique-open-park.webp"
   },
