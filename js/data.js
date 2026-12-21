@@ -116,7 +116,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-28", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Primera fecha de Blavicio en Open Park esta temporada: una noche de música electrónica bajo la carpa de El Placer, junto al puente de La Barra. Entradas en Entraste; la grilla se confirma con la organización.",
-    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 45",
+    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 30",
     photo: "blavicio-open-park.webp"
   },
   {
@@ -526,7 +526,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-06", time: "23:59",
     place: "Open Park, Punta del Este",
     desc: "La fiesta Bresh, nacida en Buenos Aires, llega a Open Park de la mano de Piano Piano. Entradas General y VIP (+23).",
-    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 50",
+    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 30",
     photo: "bresh-open-park.webp"
   },
   {
