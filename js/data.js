@@ -584,7 +584,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Collage Universe recibe el 2027 en Aguaverde Wine Lodge con Sibil b2b Mayell y Tomas Station b3b Gulp b3b Momo Trosman. Entradas limitadas.",
-    tickets: "https://venti.live/evento/s31-12-2026-collage-nye-aguaverde-wine-lodge", price: "Desde USD 100",
+    tickets: "https://venti.live/evento/s31-12-2026-collage-nye-aguaverde-wine-lodge", price: "Desde USD 118",
     contact: "https://instagram.com/collage_universe_",
     photo: "collage-nye-aguaverde.webp"
   },
@@ -610,7 +610,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-05", time: "19:00",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Collage y el sello Yoyaku presentan Heart Chakra en Aguaverde Wine Lodge, con Satoshi Tomiie, Nicola Cruz y Sonja Moonear, entre otros.",
-    tickets: "https://venti.live/evento/s05-01-2027-heart-chakra-hosted-by-yoyaku-aguaverde-wine-lodge", price: "Desde USD 48",
+    tickets: "https://venti.live/evento/s05-01-2027-heart-chakra-hosted-by-yoyaku-aguaverde-wine-lodge", price: "Desde USD 55",
     contact: "https://instagram.com/collage_universe_",
     photo: "heart-chakra-aguaverde.webp"
   },
@@ -846,7 +846,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Fiesta de Navidad de Spot en OAK Lotus, hasta las 6:00. Para mayores de 21.",
     tickets: "https://www.cobraticket.uy/e/oak-navidad-by-spot-748734",
-    price: "Desde USD 25",
+    price: "Desde USD 30",
     photo: "oak-navidad-spot.webp"
   },
   {
@@ -934,7 +934,7 @@ const EV = [
     place: "Rambla General Artigas 652, Punta del Este",
     desc: "Fiesta Loka Open Summer sobre la rambla de la Península, hasta las 6:00. Para mayores de 18.",
     tickets: "https://www.cobraticket.uy/e/loka-open-summer-712712",
-    price: "Desde USD 10",
+    price: "Desde USD 12",
     photo: "loka-open-summer.webp"
   },
   {
@@ -989,7 +989,7 @@ const EV = [
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Collage cierra la temporada con Resolute, por primera vez en Punta: Ricardo Villalobos, Kenny Larkin, Cassy, Tania Vulcano, Konstantin y Pabels.",
     tickets: "https://venti.live/evento/s08-01-2027-collage-meets-resolute",
-    price: "Desde USD 40",
+    price: "Desde USD 48",
     contact: "https://instagram.com/collage_universe_",
     photo: "collage-resolute-aguaverde.webp"
   },
