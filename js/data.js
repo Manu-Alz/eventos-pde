@@ -71,7 +71,7 @@ const EV = [
     title: "Hot Since 82: NYE 2027",
     cat: "Fiestas", date: "2026-12-31", time: "23:55",
     place: "Medellín Polo Club, Ruta 10 km 176 (Punta del Este)",
-    tickets: "https://venti.live/evento/hot-since-82-NYE-la-finca-%26-fragment", price: "Desde USD 100",
+    tickets: "https://venti.live/evento/hot-since-82-NYE-la-finca-%26-fragment", price: "Desde USD 120",
     desc: "Hot Since 82, el productor británico detrás de Knee Deep In Sound, encabeza el Año Nuevo en La Pista del Medellín Polo Club junto a Manu Desrets y Báez & Saint.",
     photo: "hot-since-82-polo-medellin.webp",
     portada: true
@@ -132,7 +132,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-30", time: "18:00",
     place: "Ruta 104 km 3,5, Manantiales",
     desc: "Corona Sunset vuelve a Manantiales: música al atardecer desde las 18:00, con la mejor hora de luz de la costa. Line-up a confirmar.",
-    tickets: "https://app.entraste.com/events/corona-sunset", price: "Desde USD 60",
+    tickets: "https://app.entraste.com/events/corona-sunset", price: "Desde USD 45",
     photo: "corona-sunset-manantiales.webp"
   },
   {
@@ -219,7 +219,7 @@ const EV = [
     title: "You Are My Tribe",
     cat: "Fiestas", date: "2027-01-08", time: "19:00",
     place: "Narbona Wine Lodge, Punta del Este",
-    tickets: "https://venti.live/evento/MY-TRIBE-Closing-you-are-my-tribe-closing", price: "Desde USD 60",
+    tickets: "https://venti.live/evento/MY-TRIBE-Closing-you-are-my-tribe-closing", price: "Desde USD 70",
     desc: "My Tribe vuelve a Narbona Wine Lodge con una nueva fecha de la serie: música electrónica y tarde al aire libre desde las 19:00. Line-up a confirmar.",
     photo: "you-are-my-tribe-narbona.webp"
   },
@@ -333,7 +333,7 @@ const EV = [
     title: "Volvé Mi Negra",
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
-    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 65",
+    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 49",
     desc: "Volvé Mi Negra, sábado 2 de enero en El Bosque (Ruta 10 km 169): noche de fiesta de verano en Punta del Este. Entradas en Entraste.",
     contact: "https://instagram.com/volveminegra",
     photo: "volve-mi-negra-pde.webp"
@@ -411,7 +411,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "La Barra, Punta del Este",
     desc: "Box recibe el 2027 en La Barra con open bar. Hay entradas generales y VIP Standing.",
-    tickets: "https://app.entraste.com/events/box-nye-2027", price: "Desde USD 140",
+    tickets: "https://app.entraste.com/events/box-nye-2027", price: "Desde USD 105",
     photo: "box-nye-la-barra.webp"
   },
   {
@@ -846,7 +846,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Fiesta de Navidad de Spot en OAK Lotus, hasta las 6:00. Para mayores de 21.",
     tickets: "https://www.cobraticket.uy/e/oak-navidad-by-spot-748734",
-    price: "Desde USD 30",
+    price: "Desde USD 50",
     photo: "oak-navidad-spot.webp"
   },
   {
@@ -857,7 +857,7 @@ const EV = [
     place: "Café del Mar, Serena Hotel, Parada 24, Playa Mansa",
     desc: "Sunset de Makara frente al mar en Café del Mar: techengue, house y cachengue hasta la 1:00. Código de vestimenta: blanco o dorado. Para mayores de 24.",
     tickets: "https://www.cobraticket.uy/e/sunset-makara-854622",
-    price: "Desde $ 590",
+    price: "Desde $ 650",
     photo: "sunset-makara-navidad.webp"
   },
   {
@@ -868,7 +868,7 @@ const EV = [
     place: "Giros, Ventura Alegre 1026, Maldonado",
     desc: "Chole Giannotti, cantante y fundador de Abuela Coca, repasa toda su discografía y canciones de otros. Para mayores de 18.",
     tickets: "https://www.cobraticket.uy/e/chole-en-maldonado-giros-847337",
-    price: "Desde $ 500",
+    price: "Desde $ 300",
     photo: "chole-giros-maldonado.webp"
   },
   {
