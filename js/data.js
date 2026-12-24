@@ -81,7 +81,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:00",
     place: "Open Park, El Placer",
     desc: "Marco Carola, el DJ italiano fundador de Music On, toca b2b con Dennis Cruz en Open Park, con Mau P, Frank Storm y Anto Zagu. Tech house de pista para abrir enero con una de las marcas más reconocidas del club.",
-    tickets: "https://entraste.com/evento/music-on-pde-2027", price: "Desde USD 70",
+    tickets: "https://entraste.com/evento/music-on-pde-2027", price: "Desde USD 75",
     photo: "music-on-open-park.webp",
     portada: true
   },
@@ -116,7 +116,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-28", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Primera fecha de Blavicio en Open Park esta temporada: una noche de música electrónica bajo la carpa de El Placer, junto al puente de La Barra. Entradas en Entraste; la grilla se confirma con la organización.",
-    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 30",
+    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 37",
     photo: "blavicio-open-park.webp"
   },
   {
@@ -459,7 +459,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-03", time: "22:00",
     place: "Medellín Polo Club, Ruta 10 km 176 (Punta del Este)",
     desc: "Flow, la marca del DJ holandés Franky Rizardo, llega por primera vez a Punta del Este, en La Pista de Medellín. Suma residencias en Fabric London y Pacha Ibiza y escenario propio en Tomorrowland. Ingreso hasta las 4:00, solo mayores de 18.",
-    tickets: "https://venti.live/evento/PM-Pres-LISTEN-TO-FLOW-FRANKY-RIZARDO", price: "Desde USD 90",
+    tickets: "https://venti.live/evento/PM-Pres-LISTEN-TO-FLOW-FRANKY-RIZARDO", price: "Desde USD 110",
     photo: "franky-rizardo-polo-medellin.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -516,7 +516,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-05", time: "23:30",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Quinta edición de la fiesta de Meller, con barra libre toda la noche y hasta las 6:00. Entradas Silver (+25) y Club (+28); el lugar se anuncia más cerca de la fecha.",
-    tickets: "https://www.cobraticket.uy/e/meller-open-bar-50127-468751", price: "Desde USD 110",
+    tickets: "https://www.cobraticket.uy/e/meller-open-bar-50127-468751", price: "Desde USD 115",
     contact: "https://melleruruguay.com/pages/open-bar",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "meller-open-bar-pde.webp"
@@ -846,7 +846,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Fiesta de Navidad de Spot en OAK Lotus, hasta las 6:00. Para mayores de 21.",
     tickets: "https://www.cobraticket.uy/e/oak-navidad-by-spot-748734",
-    price: "Desde USD 50",
+    price: "Desde USD 60",
     photo: "oak-navidad-spot.webp"
   },
   {
@@ -857,7 +857,7 @@ const EV = [
     place: "Café del Mar, Serena Hotel, Parada 24, Playa Mansa",
     desc: "Sunset de Makara frente al mar en Café del Mar: techengue, house y cachengue hasta la 1:00. Código de vestimenta: blanco o dorado. Para mayores de 24.",
     tickets: "https://www.cobraticket.uy/e/sunset-makara-854622",
-    price: "Desde $ 650",
+    price: "Desde $ 750",
     photo: "sunset-makara-navidad.webp"
   },
   {
@@ -879,7 +879,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Fiesta Picheo 808 en OAK Lotus, hasta las 6:00. Para mayores de 20.",
     tickets: "https://www.cobraticket.uy/e/picheo-808-131125",
-    price: "Desde USD 20",
+    price: "Desde USD 25",
     photo: "picheo-808-oak-2612.webp"
   },
   {
