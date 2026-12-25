@@ -45,7 +45,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-29", time: "23:59",
     place: "Open Park, El Placer (puente de La Barra)",
     desc: "Solomun, el DJ bosnio-alemán fundador del sello Diynamic y figura de Ibiza, llega a la carpa de Open Park con su deep y tech house melódico. Una de las noches más esperadas del cierre de 2026 en Punta del Este.",
-    tickets: "https://app.entraste.com/events/solomun-pde-2026", price: "Desde USD 120",
+    tickets: "https://app.entraste.com/events/solomun-pde-2026", price: "Desde USD 130",
     photo: "solomun-open-park.webp",
     portada: true
   },
@@ -741,7 +741,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-28", time: "22:00",
     place: "La Pista, Medellín Polo Club",
     desc: "La Juanita trae a Innellea, con Chapa & Castelo, Bob Tosh y This & That, de 22:00 a 6:00 (se entra hasta las 4:00). Para mayores de 18.",
-    tickets: "https://venti.live/evento/LajuanitaPuntadelEste", price: "Desde USD 60",
+    tickets: "https://venti.live/evento/LajuanitaPuntadelEste", price: "Desde USD 80",
     photo: "la-juanita-innellea-polo-medellin.webp"
   },
   {
