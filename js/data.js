@@ -107,7 +107,7 @@ const EV = [
     title: "Nick Warren + Sébastien Léger",
     cat: "Fiestas", date: "2026-12-27", time: "19:00",
     place: "Narbona Wine Lodge, Punta del Este",
-    tickets: "https://venti.live/evento/MY-TRIBE-Opening-You-Are-My-Tribe", price: "Desde USD 85",
+    tickets: "https://venti.live/evento/MY-TRIBE-Opening-You-Are-My-Tribe", price: "Desde USD 100",
     desc: "My Tribe en Narbona Wine Lodge, desde las 19:00: Nick Warren, leyenda del progressive house británico (Way Out West), junto al francés Sébastien Léger, ffiña y Jero Rosella. Música para el atardecer y para seguir de largo.",
     photo: "nick-warren-narbona.webp"
   },
@@ -163,7 +163,7 @@ const EV = [
     title: "Blavicio en Open Park (2.ª fecha)",
     cat: "Fiestas", date: "2027-01-05", time: "23:59",
     place: "Open Park, El Placer",
-    tickets: "https://app.entraste.com/events/blavicio-5-de-enero", price: "Desde USD 65",
+    tickets: "https://app.entraste.com/events/blavicio-5-de-enero", price: "Desde USD 70",
     desc: "Segunda fecha de Blavicio en Open Park esta temporada, bajo la carpa de El Placer, junto al puente de La Barra. Entradas en Entraste.",
     photo: "blavicio-open-park.webp"
   },
@@ -179,7 +179,7 @@ const EV = [
     title: "Colyn en Playa Brava",
     cat: "Fiestas", date: "2026-12-27", time: "21:00",
     place: "Roll & Rock Beach House, Parada 8, Playa Brava",
-    tickets: "https://venti.live/evento/colyn-27-de-diciembre-en-pde", price: "Desde USD 40",
+    tickets: "https://venti.live/evento/colyn-27-de-diciembre-en-pde", price: "Desde USD 50",
     desc: "Colyn, uno de los nombres que más suena en el melodic techno actual, toca frente al mar en Roll & Rock Beach House (Parada 8, Playa Brava) junto a Belu Clavero y BIØY. Música al aire libre desde las 21:00.",
     photo: "colyn-playa-brava.webp"
   },
@@ -333,7 +333,7 @@ const EV = [
     title: "Volvé Mi Negra",
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
-    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 49",
+    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 65",
     desc: "Volvé Mi Negra, sábado 2 de enero en El Bosque (Ruta 10 km 169): noche de fiesta de verano en Punta del Este. Entradas en Entraste.",
     contact: "https://instagram.com/volveminegra",
     photo: "volve-mi-negra-pde.webp"
@@ -890,7 +890,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "La última fiesta del año en La Barra, de Core Sound, Alegría y Clarita, hasta las 5:00. Para mayores de 15.",
     tickets: "https://www.cobraticket.uy/e/jazmin-710943",
-    price: "Desde USD 30",
+    price: "Desde USD 35",
     photo: "jazmin-oak.webp"
   },
   {
