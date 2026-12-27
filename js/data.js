@@ -179,7 +179,7 @@ const EV = [
     title: "Colyn en Playa Brava",
     cat: "Fiestas", date: "2026-12-27", time: "21:00",
     place: "Roll & Rock Beach House, Parada 8, Playa Brava",
-    tickets: "https://venti.live/evento/colyn-27-de-diciembre-en-pde", price: "Desde USD 50",
+    tickets: "https://venti.live/evento/colyn-27-de-diciembre-en-pde", price: "Desde USD 80",
     desc: "Colyn, uno de los nombres que más suena en el melodic techno actual, toca frente al mar en Roll & Rock Beach House (Parada 8, Playa Brava) junto a Belu Clavero y BIØY. Música al aire libre desde las 21:00.",
     photo: "colyn-playa-brava.webp"
   },
@@ -195,7 +195,7 @@ const EV = [
     title: "Pasan Cosas en Narbona",
     cat: "Fiestas", date: "2026-12-29", time: "19:00",
     place: "Narbona Wine Lodge, Punta del Este",
-    tickets: "https://venti.live/evento/MY-TRIBE-Pasan-Cosas", price: "Desde USD 60",
+    tickets: "https://venti.live/evento/MY-TRIBE-Pasan-Cosas", price: "Desde USD 70",
     desc: "My Tribe presenta Pasan Cosas en Narbona Wine Lodge: una tarde-noche de música electrónica entre viñedos, desde las 19:00.",
     photo: "pasan-cosas-narbona.webp"
   },
@@ -411,7 +411,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "La Barra, Punta del Este",
     desc: "Box recibe el 2027 en La Barra con open bar. Hay entradas generales y VIP Standing.",
-    tickets: "https://app.entraste.com/events/box-nye-2027", price: "Desde USD 105",
+    tickets: "https://app.entraste.com/events/box-nye-2027", price: "Desde USD 112",
     photo: "box-nye-la-barra.webp"
   },
   {
@@ -500,7 +500,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-27", time: "23:59",
     place: "OAK, Punta del Este",
     desc: "Under Rail arranca el verano en OAK con el dúo italiano Elbio & Denis (tech house, minimal y groove), más Cipolla & Myla y Otto.",
-    tickets: "https://venti.live/evento/under-rail-punta-del-este-27-12", price: "Desde USD 40",
+    tickets: "https://venti.live/evento/under-rail-punta-del-este-27-12", price: "Desde USD 50",
     photo: "under-rail-oak.webp"
   },
   {
@@ -732,7 +732,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-27", time: "23:59",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Roots, una fiesta nueva de Brothers para el verano 2027. General +22 y VIP Standing +25; el lugar se anuncia más cerca de la fecha.",
-    tickets: "https://app.entraste.com/events/roots", price: "Agotado",
+    tickets: "https://app.entraste.com/events/roots", price: "Desde USD 70",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "roots-pde.webp"
   },
