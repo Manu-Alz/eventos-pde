@@ -116,7 +116,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-28", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Primera fecha de Blavicio en Open Park esta temporada: una noche de música electrónica bajo la carpa de El Placer, junto al puente de La Barra. Entradas en Entraste; la grilla se confirma con la organización.",
-    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 37",
+    tickets: "https://app.entraste.com/events/blavicio-1st-chapter-at-open-park", price: "Desde USD 50",
     photo: "blavicio-open-park.webp"
   },
   {
@@ -333,7 +333,7 @@ const EV = [
     title: "Volvé Mi Negra",
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
-    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 65",
+    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 49",
     desc: "Volvé Mi Negra, sábado 2 de enero en El Bosque (Ruta 10 km 169): noche de fiesta de verano en Punta del Este. Entradas en Entraste.",
     contact: "https://instagram.com/volveminegra",
     photo: "volve-mi-negra-pde.webp"
@@ -508,7 +508,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:00",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Bonaire vuelve a Aguaverde Wine Lodge con Pabels, Dobao, Juna, Pato Mallet, Loïc, Signo, Rockets e Isabella. Para mayores de 23.",
-    tickets: "https://venti.live/evento/bonaire-punta-del-este-2027", price: "Desde USD 100",
+    tickets: "https://venti.live/evento/bonaire-punta-del-este-2027", price: "Desde USD 115",
     photo: "bonaire-aguaverde.webp"
   },
   {
@@ -628,7 +628,7 @@ const EV = [
     cat: "Música en vivo", date: "2027-01-07", time: "17:00",
     place: "Ferona Club Social, calle Albatros, La Juanita",
     desc: "Segunda edición del festival al aire libre en La Juanita: dos escenarios con Hugo Fattoruso, Grela, Daltónica, La Grecia, El Crimen del Siglo y Abril Olivera, DJs de vinilos, food trucks y barra, de 17:00 a 00:00.",
-    tickets: "https://venti.live/evento/festivalona", price: "Desde USD 40",
+    tickets: "https://venti.live/evento/festivalona", price: "Desde USD 50",
     photo: "festivalona-ferona.webp"
   },
   {
@@ -945,7 +945,7 @@ const EV = [
     place: "OAK Lotus La Barra, Ruta 10, La Barra",
     desc: "Fiesta Picheo 808 en OAK Lotus, hasta las 6:00. Para mayores de 20.",
     tickets: "https://www.cobraticket.uy/e/picheo-808-994585",
-    price: "Desde USD 20",
+    price: "Desde USD 25",
     photo: "picheo-808-oak-0201.webp"
   },
   {
