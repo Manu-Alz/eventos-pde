@@ -324,7 +324,7 @@ const EV = [
     place: "Ruta 104 km 3,5, Punta del Este",
     map: "https://www.google.com/maps/search/?api=1&query=-34.870806,-54.819389",
     desc: "Sensation, la fiesta que nació en Ámsterdam y se hizo famosa por su producción y su código de vestimenta, recibe el 2027 en Ruta 104 km 3,5. Entradas en Entraste; seguí su Instagram para novedades.",
-    tickets: "https://app.entraste.com/events/sensation-new-years-eve", price: "Desde USD 130",
+    tickets: "https://app.entraste.com/events/sensation-new-years-eve", price: "Desde USD 150",
     contact: "https://instagram.com/sensation_pde",
     photo: "sensation-pde.webp",
     portada: true
@@ -333,7 +333,7 @@ const EV = [
     title: "Volvé Mi Negra",
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
-    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 49",
+    tickets: "https://app.entraste.com/events/volve-mi-negra-pde-0201", price: "Desde USD 65",
     desc: "Volvé Mi Negra, sábado 2 de enero en El Bosque (Ruta 10 km 169): noche de fiesta de verano en Punta del Este. Entradas en Entraste.",
     contact: "https://instagram.com/volveminegra",
     photo: "volve-mi-negra-pde.webp"
@@ -419,7 +419,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Fantasy, la fiesta de Año Nuevo de Open Park, con open bar junto al puente de La Barra. Organizan About, Blackout, Kabûl y Brothers.",
-    tickets: "https://app.entraste.com/events/fantasy-nye-2027", price: "Desde USD 120",
+    tickets: "https://app.entraste.com/events/fantasy-nye-2027", price: "Desde USD 112",
     photo: "fantasy-nye-open-park.webp"
   },
   {
@@ -427,7 +427,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
     desc: "El Templo recibe el 2027 en El Bosque con dos escenarios, el Commercial Stage y el Humanos Stage. Para mayores de 30, con entradas generales, VIP y opción con consumo incluido.",
-    tickets: "https://app.entraste.com/events/el-templo-nye-2027", price: "Desde USD 120",
+    tickets: "https://app.entraste.com/events/el-templo-nye-2027", price: "Desde USD 150",
     photo: "el-templo-nye-el-bosque.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -435,7 +435,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-29", time: "23:59",
     place: "Ruta 104 km 3,5, Manantiales",
     desc: "Palito Bombón, el martes 29 de diciembre en Ruta 104 km 3,5. Sector general para mayores de 23 y VIP Standing para mayores de 25.",
-    tickets: "https://app.entraste.com/events/palito-bombon", price: "Desde USD 40",
+    tickets: "https://app.entraste.com/events/palito-bombon", price: "Desde USD 60",
     photo: "palito-bombon-ruta-104.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -443,7 +443,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "Ruta 104 km 3,5, Manantiales",
     desc: "Lovers, el sábado 2 de enero en Ruta 104 km 3,5. Sector general para mayores de 21 y VIP Standing para mayores de 24.",
-    tickets: "https://app.entraste.com/events/lovers", price: "Desde USD 40",
+    tickets: "https://app.entraste.com/events/lovers", price: "Desde USD 45",
     photo: "lovers-ruta-104.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -451,7 +451,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-03", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Arde By JW vuelve a Open Park el domingo 3 de enero, bajo la carpa de El Placer, junto al puente de La Barra. Hay sector general, VIP Standing (mayores de 22) y Backstage (mayores de 25).",
-    tickets: "https://app.entraste.com/events/arde-by-jw-2027", price: "Desde USD 70",
+    tickets: "https://app.entraste.com/events/arde-by-jw-2027", price: "Desde USD 64",
     photo: "arde-by-jw-open-park.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -516,7 +516,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-05", time: "23:30",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Quinta edición de la fiesta de Meller, con barra libre toda la noche y hasta las 6:00. Entradas Silver (+25) y Club (+28); el lugar se anuncia más cerca de la fecha.",
-    tickets: "https://www.cobraticket.uy/e/meller-open-bar-50127-468751", price: "Desde USD 115",
+    tickets: "https://www.cobraticket.uy/e/meller-open-bar-50127-468751", price: "Desde USD 120",
     contact: "https://melleruruguay.com/pages/open-bar",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "meller-open-bar-pde.webp"
@@ -526,7 +526,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-06", time: "23:59",
     place: "Open Park, Punta del Este",
     desc: "La fiesta Bresh, nacida en Buenos Aires, llega a Open Park de la mano de Piano Piano. Entradas General y VIP (+23).",
-    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 30",
+    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 60",
     photo: "bresh-open-park.webp"
   },
   {
@@ -672,7 +672,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:59",
     place: "Punta del Este (lugar a confirmar)",
     desc: "Fiesta Pimienta, con Bocaenboca y Brothers, de 23:59 a 5:00. Para mayores de 25; el lugar se anuncia más cerca de la fecha.",
-    tickets: "https://app.entraste.com/events/pimienta-0301", price: "Desde USD 40",
+    tickets: "https://app.entraste.com/events/pimienta-0301", price: "Desde USD 60",
     traslado: false,   // sin lugar confirmado no hay pin ni Uber: sacalo cuando anuncien dónde es
     photo: "pimienta-pde.webp"
   },
@@ -681,7 +681,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-08", time: "23:59",
     place: "Open Park, Punta del Este",
     desc: "Festival de Fernet Branca y Brothers en Open Park. Entradas General (+19), VIP Standing (+22) y Backstage (+25).",
-    tickets: "https://app.entraste.com/events/festival-0801", price: "Desde USD 45",
+    tickets: "https://app.entraste.com/events/festival-0801", price: "Desde USD 60",
     photo: "festival-fernet-branca-open-park.webp"
   },
   {
@@ -834,7 +834,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-04", time: "23:59",
     place: "Ruta 104 km 3,5, Manantiales",
     desc: "Pixel, la fiesta de Brothers con barra libre, vuelve a la Ruta 104. General +19, VIP +21 y Backstage +23.",
-    tickets: "https://app.entraste.com/events/pixel", price: "Desde USD 70",
+    tickets: "https://app.entraste.com/events/pixel", price: "Desde USD 56",
     photo: "pixel-ruta-104.webp"
   },
   /* Cargados el 16/12 (fuentes: CobraTicket y Venti) */
