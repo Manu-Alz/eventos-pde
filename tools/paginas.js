@@ -256,7 +256,9 @@ const CAT_GUIDE = {
   "Festivales": { slug: "festivales-en-punta-del-este", h1: "Festivales en Punta del Este", more: "Más festivales en Punta del Este",
     intro: "Festivales de cine, música y cultura en Punta del Este y Maldonado durante toda la temporada." },
   "Gastronomía": { slug: "gastronomia-en-punta-del-este", h1: "Gastronomía en Punta del Este", more: "Más gastronomía en Punta del Este",
-    intro: "Ferias, cenas, catas y eventos gastronómicos en Punta del Este, La Barra y José Ignacio." }
+    intro: "Ferias, cenas, catas y eventos gastronómicos en Punta del Este, La Barra y José Ignacio." },
+  "Teatro y humor": { slug: "teatro-y-humor-en-punta-del-este", h1: "Teatro y humor en Punta del Este", more: "Más teatro y humor en Punta del Este",
+    intro: "Teatro, stand up, magia e improvisación en Punta del Este y Maldonado: obras y humoristas en el Cine Teatro Cantegril, Casa Trompo, Pueblo Narakan y más, con fecha, hora, lugar y entradas." }
 };
 const monthKey = iso => iso.slice(0, 7);
 const monthName = ym => `${MESES[+ym.slice(5, 7) - 1]} ${ym.slice(0, 4)}`;

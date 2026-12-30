@@ -12,6 +12,9 @@ const cargados = ctx.EV.map(e => decodeURIComponent(e.tickets || "") + " " + (e.
 const UA = { headers: { "User-Agent": "Mozilla/5.0" } };
 const get = async u => { try { const r = await fetch(u, UA); return r.ok ? await r.text() : ""; } catch (_) { return ""; } };
 const PDE = /punta|maldonado|barra|manantiales|ignacio|ballena|solanas|juanita|garz|piri|pan de az|laguna del sauce/i;   // zona permitida (CLAUDE.md, punto 1)
+/* Corre `fn` sobre la lista de a `n` por vez, para que no tarde sin cargar los sitios */
+const tandas = async (lista, fn, n) => { const cola = [...lista]; await Promise.all(Array.from({ length: n }, async () => { while (cola.length) await fn(cola.shift()); })); };
+const redtickets = require("./redtickets.js");
 const linea = (ya, fecha, titulo, lugar, extra, link) => console.log(`${ya ? "ya    " : "NUEVO "} ${fecha} | ${titulo} | ${lugar || "SIN LUGAR"} | ${extra || ""} | ${link}`);
 
 (async () => {
@@ -49,12 +52,13 @@ const linea = (ya, fecha, titulo, lugar, extra, link) => console.log(`${ya ? "ya
 
   console.log("\n=== CobraTicket");
   const cobra = [...new Set(((await get("https://www.cobraticket.uy/eventos")).match(/\/e\/[a-z0-9-]+/g) || []))];
-  for (const s of cobra) {
+  const filasCobra = [];
+  await tandas(cobra, async s => {
     const t = await get("https://www.cobraticket.uy" + s);
     const d = (t.match(/startAt:"([^"]+)"/) || [])[1] || "?";
     const v = t.match(/name:"([^"]{0,60})",address:"([^"]*)",region:"([^"]*)"/);
-    if (!v || !PDE.test(v.join(" ")) || /congreso|jornada|simposio/i.test(s)) continue;
-    if (d !== "?" && d.slice(0, 10) < HOY) continue;                              // ya pasó
+    if (!v || !PDE.test(v.join(" ")) || /congreso|jornada|simposio/i.test(s)) return;
+    if (d !== "?" && d.slice(0, 10) < HOY) return;                              // ya pasó
     const titulo = ((t.match(/<title>([^<|]+)/) || [])[1] || s).trim();
     const num = (s.match(/-(\d{5,})$/) || [])[1];                                  // CobraTicket cambia el nombre del link, no el número
     const ya = cargados.includes(s.slice(3)) || Boolean(num && new RegExp(`cobraticket\\.uy/e/[a-z0-9-]*-${num}\\b`).test(cargados));
@@ -70,18 +74,35 @@ const linea = (ya, fecha, titulo, lugar, extra, link) => console.log(`${ya ? "ya
     }
     const edad = (t.match(/minAge:(\d+)/) || [])[1], geo = (t.match(/destination=(-?[\d.]+,-?[\d.]+)/) || [])[1], img = (t.match(/og:image" content="([^"]+)"/) || [])[1];
     const extra = ya ? "" : [precio && `desde ${precio}`, edad && `+${edad}`, geo && `geo ${geo}`, img && `póster ${img}`].filter(Boolean).join(" · ");
-    linea(ya, d.slice(0, 16), titulo, `${v[1]}, ${v[2]}, ${v[3]}`, extra, "https://www.cobraticket.uy" + s);
-  }
+    filasCobra.push([ya, d.slice(0, 16), titulo, `${v[1]}, ${v[2]}, ${v[3]}`, extra, "https://www.cobraticket.uy" + s]);
+  }, 8);
+  filasCobra.sort((x, y) => (x[1] < y[1] ? -1 : 1)).forEach(f => linea(...f));
 
   console.log("\n=== RedTickets");
+  /* La sección la define el número (el nombre del link no cuenta): 2 Música, 3 Teatro, 4 Fiestas, 6 Especiales, 7 Turismo, 8 Deportes.
+     Viene de a 24 por página y la primera es la 0. */
   const rt = new Set();
-  for (const sec of ["Musica", "Fiestas", "Teatro", "Deportes", "Festivales", "Especiales"])
-    ((await get(`https://redtickets.uy/seccion/UY-2/${sec}`)).match(/\/evento\/[^"]+\/\d+\//g) || []).forEach(x => rt.add(x));
-  for (const s of rt) {
-    const t = (await get("https://redtickets.uy" + s)).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-    const info = (t.match(/Buscar (.{0,180})/) || [])[1] || "";
-    if (!PDE.test(info)) continue;
-    linea(cargados.includes(s.match(/\/(\d+)\/$/)[1]), "", info.slice(0, 110), "", "", "https://redtickets.uy" + s);
-  }
+  await tandas([2, 3, 4, 6, 7, 8], async n => {
+    const propios = new Set();
+    for (let p = 0; p <= 15; p++) {
+      const l = (await get(`https://redtickets.uy/seccion/UY-${n}/x/${p}`)).match(/\/evento\/[^"]+\/\d+\//g) || [];
+      const antes = propios.size; l.forEach(x => { propios.add(x); rt.add(x); });
+      if (propios.size === antes) break;                                           // no hay más páginas
+    }
+  }, 6);
+  /* Medio y Medio publica su grilla completa en su web, con los links de RedTickets */
+  ((await get("https://www.medioymedio.com/shows")).match(/redtickets\.uy\/evento\/[^"\\ ]+\/\d+\//g) || []).forEach(x => rt.add(x.replace("redtickets.uy", "")));
+  const filas = [];
+  await tandas([...rt], async s => {
+    const h = await get("https://redtickets.uy" + s);
+    const e = redtickets.leer(h);
+    if (!e || (e.geo ? !e.enPDE : !PDE.test(e.titulo + " " + e.texto.slice(e.texto.indexOf(e.titulo), e.texto.indexOf(e.titulo) + 300)))) return;   // la zona va por coordenadas; por el texto solo si no tiene
+    const fut = e.fechas.filter(f => f.date >= HOY);
+    if (!fut.length) return;
+    const lugar = ((e.texto.match(/ hs (?:&amp; \d+ más )?([^-]{3,60} - .{0,60})/) || [])[1] || "").trim();
+    const extra = [e.precio ? `desde ${e.precio.moneda} ${e.precio.valor}` : "AGOTADO", e.edad && `+${e.edad}`, e.geo ? `geo ${e.geo}` : "SIN GEO", e.img && `póster ${e.img}`].filter(Boolean).join(" · ");
+    filas.push([cargados.includes(`/${e.id}`), fut.map(f => `${f.date} ${f.time}`).join(", "), e.titulo, lugar, extra, "https://redtickets.uy" + s]);
+  }, 8);
+  filas.sort((x, y) => (x[1] < y[1] ? -1 : 1)).forEach(f => linea(...f));
   console.log(`\nHoy: ${HOY}. Antes de cargar: confirmá lugar, hora y precio EN VENTA (no los lotes agotados) en la página de cada evento.`);
 })();

@@ -10,7 +10,7 @@ Start with `node tools/buscar-eventos.js` (lists what's on sale and marks what's
 
 1. **Real data, only in Punta del Este** (La Barra, Manantiales, José Ignacio, Maldonado and Punta Ballena/Solanas count). Verify date, time and venue on the ticketing page or the official source. Montevideo, Canelones and other cities do not go in. Events can be added without asking the owner.
 2. **`js/data.js`.** Copy a similar event and fill in:
-   - required: `title`, `cat` (one of the 7 categories), `date`, `time` (24h, or "A confirmar"), `place` and `desc` (1 or 2 lines, in Spanish);
+   - required: `title`, `cat` (one of the 8 categories in `CATS`), `date`, `time` (24h, or "A confirmar"), `place` and `desc` (1 or 2 lines, in Spanish);
    - when known: `tickets`, `price`.
    - Strip tracking parameters from links (utm_, fbclid, seller_code, or other sellers' referral codes).
 3. **Map:** the event needs a pin. The `place` must contain a name from `VENUES` (js/config.js), or the event must carry `geo: [lat, lng]`. For a new venue, add it to `VENUES` with real coordinates (Nominatim/OpenStreetMap). If there is no exact location, note it in PENDIENTES.md.

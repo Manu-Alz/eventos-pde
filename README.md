@@ -14,7 +14,7 @@ Desde noviembre de 2026 la web trabaja sola. **Lo único que hay que hacer es co
 - **Herramientas:**
   - `node tools/buscar-eventos.js` busca eventos nuevos.
   - `node tools/revisar-eventos.js --links` revisa que todo esté en orden.
-  - `node tools/precios.js` muestra qué precio cambió en Venti, CobraTicket y Entraste (`--write` lo cambia en `data.js`). El robot de GitHub lo corre solo todos los días.
+  - `node tools/precios.js` muestra qué precio cambió en Venti, CobraTicket, Entraste y RedTickets (`--write` lo cambia en `data.js`). El robot de GitHub lo corre solo todos los días.
   - `node tools/servir.js` levanta la web en tu compu, en http://localhost:8765.
 
 Las cotizaciones de traslados, los alojamientos con aliados y el cobro por día de publicación quedaron apagados. El código sigue ahí: con `CONFIG.gestion: true` vuelve el plan con cotizaciones, y lo de abajo sobre traslados, aliados, Mercado Pago y planes queda como referencia.
@@ -98,8 +98,9 @@ Para aparecer cuando alguien busca "eventos en Punta del Este", "fiestas en Punt
 
 Un evento no está "cargado" hasta que se cumplen todos los pasos. Es la misma lista que `CLAUDE.md`, con lo aprendido en cada carga.
 
-1. **Buscar.** Corré `node tools/buscar-eventos.js`. Recorre Venti, Entraste, CobraTicket y RedTickets y marca con **NUEVO** lo que todavía no está en `data.js` (salta los que ya pasaron). En CobraTicket ya te trae el precio en venta, la edad, las coordenadas y el link del póster, y reconoce un evento ya cargado aunque le hayan cambiado el nombre al link (se fija en el número del final). Después mirá a mano:
+1. **Buscar.** Corré `node tools/buscar-eventos.js`. Recorre Venti, Entraste, CobraTicket y RedTickets y marca con **NUEVO** lo que todavía no está en `data.js` (salta los que ya pasaron). En CobraTicket ya te trae el precio en venta, la edad, las coordenadas y el link del póster, y reconoce un evento ya cargado aunque le hayan cambiado el nombre al link (se fija en el número del final). De **RedTickets** recorre todas las secciones (el número manda: 2 Música, 3 Teatro, 4 Fiestas, 6 Especiales, 7 Turismo, 8 Deportes; páginas desde la 0) y la cartelera de Medio y Medio, y elige la zona por las coordenadas; los que dicen "SIN GEO" hay que mirarlos. Tarda menos de un minuto. Después mirá a mano:
    - **Passline**, en el navegador, porque bloquea a los programas;
+   - la guía de verano de **Estilo Punta** (muestras, autos clásicos, golf, polo, cine) y **Fever** (Candlelight);
    - las agendas de **Urubus**, **Modo Punta**, **Cadena del Mar**, el **Centro de Convenciones** y **Conciertos del Este**. La página de verano de Modo Punta ("Events in Punta del Este, Summer") trae el link de venta de cada fiesta: así aparecieron las de **Mi Entrada** (Punta Verano), que el buscador no recorre.
    Un "NUEVO" puede ser el mismo evento vendido en otra ticketera: fijate por el título antes de cargarlo dos veces.
 2. **Confirmar en la página de venta:**
@@ -109,6 +110,7 @@ Un evento no está "cargado" hasta que se cumplen todos los pasos. Es la misma l
    - **Precio:** el **lote más barato que está a la venta**, no el agotado. Los canjes Santander o Itaú a USD 0 no cuentan. Dónde se ve en cada ticketera:
      - **Entraste:** los lotes aparecen recién al abrir la página; vale el primero sin "AGOTADO".
      - **CobraTicket y Mi Entrada:** hay que tocar "Comprar" o "Comprar ahora".
+     - **RedTickets:** el precio final con cargo de servicio, sin mesas, packs ni estacionamiento (lo calcula `tools/redtickets.js`).
      - **Venti:** dice "Precio desde". Ojo: si una fecha se vende desde Venti Argentina, el precio viene en pesos argentinos y no sirve.
      - **Lugar en el póster:** el lugar del póster manda sobre el de la ticketera. Por ejemplo, La Juanita figura en Venti como "La Juanita", pero el póster dice Medellín Polo Club.
 3. **Cargar en `js/data.js`.** Va al final, debajo de un comentario con la fecha y las fuentes. Los campos obligatorios son `title`, `cat`, `date`, `time`, `place` y `desc`; además van `tickets`, `price` y `photo`. Si dura varios días, `endDate`. Los links van sin `utm_`, `fbclid` ni códigos de otros vendedores.
@@ -133,7 +135,7 @@ Un evento no está "cargado" hasta que se cumplen todos los pasos. Es la misma l
     - **Planilla de RRPP:** la productora de cada fiesta nueva va en `_rrpp/contactos-rrpp.xlsx`. Esa carpeta no se sube a git.
     - **README.md:** se actualiza si cambia cómo funciona algo.
 11. **Subir y controlar:** `git pull --rebase`, commit y push. Después confirmá en eventospde.com que la página nueva da 200 y que se sirve el `?v=` nuevo.
-12. **Precios de lo ya cargado:** se ponen al día solos. Todos los días el robot de GitHub corre `tools/precios.js --write`, que lee el lote más barato en venta de Venti (en USD o pesos uruguayos, nunca argentinos), CobraTicket y Entraste (sin canjes a 0 ni lotes de socios) y lo cambia en `data.js`. Si un evento se agota, deja el precio que tenía: cambialo a mano por `"Agotado"`. Los de Passline, GETIN, Ingresse, RedTickets y Mi Entrada siguen a mano.
+12. **Precios de lo ya cargado:** se ponen al día solos. Todos los días el robot de GitHub corre `tools/precios.js --write`, que lee el lote más barato en venta de Venti (en USD o pesos uruguayos, nunca argentinos), CobraTicket y Entraste (sin canjes a 0 ni lotes de socios) y RedTickets (sin entradas con código, mesas ni estacionamiento), y lo cambia en `data.js`. Un precio que no empieza con "Desde" (como "Mesa para 2: $ 5.280") se toma como puesto a mano y no lo toca. Si un evento se agota, deja el precio que tenía: cambialo a mano por `"Agotado"`. Los de Passline, GETIN, Ingresse, Mi Entrada y Fever siguen a mano.
 
 ## Qué hace la web sola
 
@@ -282,7 +284,7 @@ La pestaña "Solicitudes" tiene las columnas "Pagó", "Publicado desde" y "Hasta
 
 ## Notas
 
-- Categorías (7): Fiestas, Música en vivo, Náutica, Autos, Deportes, Festivales y Gastronomía. Para cambiar una, editá `CATS` (`config.js`).
+- Categorías (8): Fiestas, Música en vivo, Náutica, Autos, Deportes, Festivales, Gastronomía y Teatro y humor. Para cambiar una, editá `CATS` (`config.js`); una nueva también lleva su texto en `CAT_GUIDE` (`tools/paginas.js`) y sus traducciones en `js/i18n.js`.
 - Dominio: las direcciones públicas (canonical, og:url, og:image y sitemap) apuntan a https://eventospde.com/. Al activarlo en GitHub Pages, el archivo `CNAME` tiene que quedar en la raíz del repo.
 
 - **Fotos de eventos:** guardalas en `img/eventos/` con nombre `artista-lugar.webp` (minúsculas y guiones) y en data.js poné solo `photo: "artista-lugar.webp"`. Si el archivo no existe, la tarjeta usa el degradé de color. **Mejor una foto que el degradé:** si no hay póster oficial, usá una foto libre de Unsplash relacionada con el evento (licencia libre, sin pedir permiso) y anotá al lado `// foto genérica de Unsplash…` para cambiarla cuando llegue el póster. Una foto del Instagram del organizador, solo con su permiso.

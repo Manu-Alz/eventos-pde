@@ -1,6 +1,6 @@
 # Páginas de eventos: arma eventospde.com/evento/<id>/ y el sitemap con tools/build-eventos.js.
 # Corre sola cuando cambia data.js (o el resto de lo que usa) y todos los días a las 6:15 de Uruguay.
-# Antes pone al día los precios de Venti, CobraTicket y Entraste en data.js (tools/precios.js),
+# Antes pone al día los precios de Venti, CobraTicket, Entraste y RedTickets en data.js (tools/precios.js),
 # así los eventos vencidos dejan de tener página (y su foto se borra a los 3 días). Sube el resultado a main y pide a GitHub Pages que publique.
 name: Páginas de eventos
 

@@ -37,9 +37,15 @@ function slidePill(box, active, instant = false) {
   if (fresh) { pill = document.createElement("i"); pill.className = "pill"; pill.setAttribute("aria-hidden", "true"); box.prepend(pill); }
   if (!active) { pill.style.opacity = "0"; return; }
   const jump = fresh || instant || pill.style.opacity === "0";
-  if (jump) pill.style.transition = "none";
-  Object.assign(pill.style, { transform: `translate(${active.offsetLeft}px,${active.offsetTop}px)`, width: active.offsetWidth + "px", height: active.offsetHeight + "px", opacity: "1" });
-  if (jump) { void pill.offsetWidth; pill.style.transition = ""; }
+  const place = () => {
+    if (jump) pill.style.transition = "none";
+    Object.assign(pill.style, { transform: `translate(${active.offsetLeft}px,${active.offsetTop}px)`, width: active.offsetWidth + "px", height: active.offsetHeight + "px", opacity: "1" });
+    if (jump) { void pill.offsetWidth; pill.style.transition = ""; }
+  };
+  place();
+  /* En inglés y portugués los botones se traducen justo después de dibujarse y cambian de ancho: se vuelve a medir */
+  const id = box.pillId = (box.pillId || 0) + 1;
+  setTimeout(() => { if (id === box.pillId && active.isConnected) place(); }, 0);
 }
 
 /* ---------- Íconos (trazos SVG) ---------- */

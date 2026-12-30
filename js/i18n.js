@@ -155,12 +155,12 @@ const I18N = (() => {
     "Hoy": ["Today", "Hoje"], "Mañana": ["Tomorrow", "Amanhã"], "En curso": ["Happening now", "Acontecendo agora"], "Entradas": ["Tickets", "Ingressos"], "Popular": ["Popular", "Popular"],
     /* Categorías y zonas */
     "Todos": ["All", "Todos"], "Fiestas": ["Parties", "Festas"], "Música en vivo": ["Live music", "Música ao vivo"], "Náutica": ["Sailing", "Náutica"],
-    "Autos": ["Cars", "Carros"], "Deportes": ["Sports", "Esportes"], "Festivales": ["Festivals", "Festivais"], "Gastronomía": ["Food & drink", "Gastronomia"],
+    "Autos": ["Cars", "Carros"], "Deportes": ["Sports", "Esportes"], "Festivales": ["Festivals", "Festivais"], "Gastronomía": ["Food & drink", "Gastronomia"], "Teatro y humor": ["Theater & comedy", "Teatro e humor"],
     "Categorías": ["Categories", "Categorias"], "Categorías de este mes": ["This month's categories", "Categorias deste mês"],
     "Península": ["Peninsula", "Península"], "Playa Brava o Mansa": ["Playa Brava or Mansa", "Playa Brava ou Mansa"], "Me da igual": ["Anywhere", "Tanto faz"],
     /* Inicio */
     "Todo lo que pasa en Punta del Este.": ["Everything happening in Punta del Este.", "Tudo o que acontece em Punta del Este."],
-    "Fiestas, música en vivo, náutica, autos, deportes, festivales y gastronomía. Encontrá qué hacer hoy, este fin de semana o toda la temporada.": ["Parties, live music, sailing, cars, sports, festivals and food. Find what to do today, this weekend or all season long.", "Festas, música ao vivo, náutica, carros, esportes, festivais e gastronomia. Descubra o que fazer hoje, neste fim de semana ou durante toda a temporada."],
+    "Fiestas, música en vivo, teatro, náutica, autos, deportes, festivales y gastronomía. Encontrá qué hacer hoy, este fin de semana o toda la temporada.": ["Parties, live music, theater, sailing, cars, sports, festivals and food. Find what to do today, this weekend or all season long.", "Festas, música ao vivo, teatro, náutica, carros, esportes, festivais e gastronomia. Descubra o que fazer hoje, neste fim de semana ou durante toda a temporada."],
     "Buscar evento, lugar o fecha": ["Search event, venue or date", "Buscar evento, lugar ou data"], "Buscar evento": ["Search events", "Buscar evento"],
     "No encontramos eventos con esa búsqueda.": ["No events match your search.", "Não encontramos eventos com essa busca."],
     "No encontramos eventos con esa búsqueda. Probá con otra o publicá el tuyo.": ["No events match your search. Try another or list yours.", "Não encontramos eventos com essa busca. Tente outra ou publique o seu."],
@@ -329,6 +329,8 @@ const I18N = (() => {
     "Fiestas en Punta del Este": ["Parties in Punta del Este", "Festas em Punta del Este"], "Música en vivo en Punta del Este": ["Live music in Punta del Este", "Música ao vivo em Punta del Este"],
     "Náutica en Punta del Este": ["Sailing in Punta del Este", "Náutica em Punta del Este"], "Autos en Punta del Este": ["Cars in Punta del Este", "Carros em Punta del Este"],
     "Deportes en Punta del Este": ["Sports in Punta del Este", "Esportes em Punta del Este"], "Festivales en Punta del Este": ["Festivals in Punta del Este", "Festivais em Punta del Este"],
+    "Teatro y humor en Punta del Este": ["Theater & comedy in Punta del Este", "Teatro e humor em Punta del Este"], "Más teatro y humor en Punta del Este →": ["More theater & comedy in Punta del Este →", "Mais teatro e humor em Punta del Este →"],
+    "Teatro, stand up, magia e improvisación en Punta del Este y Maldonado: obras y humoristas en el Cine Teatro Cantegril, Casa Trompo, Pueblo Narakan y más, con fecha, hora, lugar y entradas.": ["Theater, stand-up, magic and improv in Punta del Este and Maldonado: plays and comedians at Cine Teatro Cantegril, Casa Trompo, Pueblo Narakan and more, with date, time, venue and tickets.", "Teatro, stand-up, mágica e improviso em Punta del Este e Maldonado: peças e humoristas no Cine Teatro Cantegril, Casa Trompo, Pueblo Narakan e mais, com data, horário, local e ingressos."],
     "Gastronomía en Punta del Este": ["Food & drink in Punta del Este", "Gastronomia em Punta del Este"],
     "Más fiestas en Punta del Este →": ["More parties in Punta del Este →", "Mais festas em Punta del Este →"], "Más música en vivo en Punta del Este →": ["More live music in Punta del Este →", "Mais música ao vivo em Punta del Este →"],
     "Más náutica en Punta del Este →": ["More sailing in Punta del Este →", "Mais náutica em Punta del Este →"], "Más eventos de autos en Punta del Este →": ["More car events in Punta del Este →", "Mais eventos de carros em Punta del Este →"],
@@ -437,7 +439,7 @@ const I18N = (() => {
     [new RegExp(`^(\\d{1,2}) de ${MF}, (?:sin eventos|(\\d+) eventos?: (.+))$`, "i"), m => `${longDate("", m[1], m[2])}, ${m[3] ? `${m[3]} ${ev(m[3])}: ${m[4]}` : ["no events", "sem eventos"][L]}`],
     [new RegExp(`^(.+), ${DF} (\\d{1,2}) de ${MF}(\\. Ver evento)?$`, "i"), m => `${m[1]}, ${longDate(m[2], m[3], m[4])}${m[5] ? `. ${D["Ver evento"][L]}` : ""}`],
     [new RegExp(`^(.+), ${DS} (\\d{1,2}) ${MS}(, en tu plan)?$`), m => `${m[1]}, ${ds(m[2])} ${m[3]} ${ms(m[4])}${m[5] ? [", in your plan", ", no seu plano"][L] : ""}`],
-    [/^(Fiestas|Música en vivo|Náutica|Autos|Deportes|Festivales|Gastronomía), (\d+) eventos?$/, m => `${D[m[1]][L]}, ${m[2]} ${ev(m[2])}`],
+    [/^(Fiestas|Música en vivo|Náutica|Autos|Deportes|Festivales|Gastronomía|Teatro y humor), (\d+) eventos?$/, m => `${D[m[1]][L]}, ${m[2]} ${ev(m[2])}`],
     [/^Mapa: (.+)$/, m => `${D["Mapa"][L]}: ${m[1]}`],
     [new RegExp(`^${DS} · (.+)$`), m => `${ds(m[1])} · ${m[2]}`],                                   // "Sáb · Soho"
     [/^(.+), ([^,]+)$/, m => { const d = dateExpr(m[2]); return d ? `${m[1]}, ${d}` : null; }],      // "FOMO Fest, 15 al 16 de enero"

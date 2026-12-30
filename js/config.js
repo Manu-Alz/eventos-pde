@@ -42,7 +42,8 @@ const CATS = {
   "Autos":          "#C98A00",   // desfiles de clásicos, karting
   "Deportes":       "#0E9A6B",   // maratones, polo
   "Festivales":     "#127C93",   // festivales culturales: cine y más
-  "Gastronomía":    "#D4572A"    // encuentros de vino y cocina
+  "Gastronomía":    "#D4572A",   // encuentros de vino y cocina
+  "Teatro y humor": "#8E6BD8"    // teatro, stand up, magia e improvisación
 };
 
 /* ============ 2b. Lugares para el mapa ============
@@ -80,7 +81,21 @@ const VENUES = {
   "Serena Hotel":           [-34.91990, -54.97168],  // Café del Mar, Parada 24 de Playa Mansa (el dato es de CobraTicket)
   "Club Defensor":          [-34.91663, -54.94102],  // Bulevar Artigas y H. de Balzac, Maldonado (el dato es de CobraTicket)
   "Lobos Rugby Club":       [-34.91809, -54.93828],  // Maldonado (el dato es de Entraste)
-  "Giros":                  [-34.90634, -54.96374]   // Ventura Alegre 1026, Maldonado (el dato es de CobraTicket)
+  "Giros":                  [-34.90634, -54.96374],  // Ventura Alegre 1026, Maldonado (el dato es de CobraTicket)
+  "Medio y Medio":          [-34.88816, -55.04185],  // Avenida del Parador Viejo, Punta Ballena (los que siguen son datos de RedTickets)
+  "Pueblo Narakan":         [-34.96583, -54.95020],  // Juan Díaz de Solís 678, Península
+  "Amici":                  [-34.87871, -55.05158],  // Strip Center Mirá, Punta Ballena
+  "Casa Trompo":            [-34.91552, -54.95836],  // 18 de Julio, Maldonado
+  "Casa de la Cultura":     [-34.91019, -54.95662],  // Rafael Pérez del Puerto 745, Maldonado
+  "Club de Teatro Fernandino": [-34.90913, -54.95920],
+  "Club del Lago":          [-34.86600, -55.05459],
+  "Club Puerto":            [-34.96523, -54.95053],
+  "Punta Shopping":         [-34.94075, -54.93441],
+  "Casapueblo":             [-34.90844, -55.04459],  // OpenStreetMap, igual que los que siguen
+  "Cantegril Country Club": [-34.92423, -54.94635],
+  "Fasano Las Piedras":     [-34.85023, -54.89440],
+  "Jean Clevers":           [-34.93901, -54.93650],
+  "Museo Ralli":            [-34.92967, -54.92705]
 };
 
 /* ============ 2c. Alojamientos con convenio (catálogo de "Armar plan") ============
