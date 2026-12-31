@@ -325,7 +325,7 @@ const EV = [
     place: "Ruta 104 km 3,5, Punta del Este",
     map: "https://www.google.com/maps/search/?api=1&query=-34.870806,-54.819389",
     desc: "Sensation, la fiesta que nació en Ámsterdam y se hizo famosa por su producción y su código de vestimenta, recibe el 2027 en Ruta 104 km 3,5. Entradas en Entraste; seguí su Instagram para novedades.",
-    tickets: "https://app.entraste.com/events/sensation-new-years-eve", price: "Desde USD 150",
+    tickets: "https://app.entraste.com/events/sensation-new-years-eve", price: "Desde USD 250",
     contact: "https://instagram.com/sensation_pde",
     photo: "sensation-pde.webp",
     portada: true
@@ -420,7 +420,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "Open Park, El Placer",
     desc: "Fantasy, la fiesta de Año Nuevo de Open Park, con open bar junto al puente de La Barra. Organizan About, Blackout, Kabûl y Brothers.",
-    tickets: "https://app.entraste.com/events/fantasy-nye-2027", price: "Desde USD 112",
+    tickets: "https://app.entraste.com/events/fantasy-nye-2027", price: "Desde USD 140",
     photo: "fantasy-nye-open-park.webp"
   },
   {
@@ -428,7 +428,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "23:59",
     place: "El Bosque, Ruta 10 km 169",
     desc: "El Templo recibe el 2027 en El Bosque con dos escenarios, el Commercial Stage y el Humanos Stage. Para mayores de 30, con entradas generales, VIP y opción con consumo incluido.",
-    tickets: "https://app.entraste.com/events/el-templo-nye-2027", price: "Desde USD 150",
+    tickets: "https://app.entraste.com/events/el-templo-nye-2027", price: "Desde USD 250",
     photo: "el-templo-nye-el-bosque.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
@@ -1194,7 +1194,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:55",
     place: "Centro de Convenciones de Punta del Este",
     desc: "Tres fiestas juntas en una sola noche en el Centro de Convenciones. VIP +21 y backstage +25.",
-    tickets: "https://redtickets.uy/evento/PARADISE--2-FANCY-X-ODISEA-X-SET/34991/", price: "Desde USD 29",
+    tickets: "https://redtickets.uy/evento/PARADISE--2-FANCY-X-ODISEA-X-SET/34991/", price: "Desde USD 35",
     geo: [-34.91949, -54.92151],
     photo: "paradise-2fancy-x-odisea-x-set.webp"
   },
@@ -1203,7 +1203,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-03", time: "16:00",
     place: "Puerto de Punta del Este",
     desc: "Fiesta a bordo al atardecer: se sale a navegar desde el puerto. Para mayores de 18.",
-    tickets: "https://redtickets.uy/evento/Yacht-Party-Loka-by-Hango/35784/", price: "Desde USD 22",
+    tickets: "https://redtickets.uy/evento/Yacht-Party-Loka-by-Hango/35784/", price: "Desde USD 27",
     geo: [-34.96395, -54.95102],
     photo: "yacht-party-loka-by-hango.webp"
   },
@@ -1398,7 +1398,7 @@ const EV = [
     cat: "Teatro y humor", date: "2027-01-07", time: "21:00",
     place: "Cine Teatro Cantegril, Punta del Este",
     desc: "Pablo Cordonet presenta \"Vengo de los 80's\" en Punta del Este.",
-    tickets: "https://redtickets.uy/evento/Vengo-de-los-80s--Pablo-Cordonet--Punta-del-Este/34444/", price: "Desde $ 1.300",
+    tickets: "https://redtickets.uy/evento/Vengo-de-los-80s--Pablo-Cordonet--Punta-del-Este/34444/", price: "Desde $ 990",
     geo: [-34.92468, -54.94564],
     photo: "pablo-cordonet-vengo-de-los-80-s.webp"
   },
@@ -1628,7 +1628,7 @@ const EV = [
     cat: "Teatro y humor", date: "2027-01-12", time: "21:00",
     place: "Cine Teatro Cantegril, Punta del Este",
     desc: "El humorista argentino Pablo Molinari presenta su nuevo espectáculo.",
-    tickets: "https://redtickets.uy/evento/DEMASIADO--PABLO-MOLINARI-NUEVO-ESPECTACULO-en-Punta-del-Este/34446/", price: "Desde $ 1.160",
+    tickets: "https://redtickets.uy/evento/DEMASIADO--PABLO-MOLINARI-NUEVO-ESPECTACULO-en-Punta-del-Este/34446/", price: "Desde $ 1.090",
     geo: [-34.92468, -54.94564],
     photo: "pablo-molinari-demasiado.webp"
   },
@@ -1724,7 +1724,7 @@ const EV = [
     cat: "Teatro y humor", date: "2027-01-15", time: "21:00",
     place: "Cine Teatro Cantegril, Punta del Este",
     desc: "El cuarto unipersonal de humor de Juampi González, sobre acercarse a los 40 sin cumplir los casilleros.",
-    tickets: "https://redtickets.uy/evento/JUAMPI-GONZALEZ--OVEJA-NEGRA--PUNTA-DEL-ESTE/34619/", price: "Desde $ 1.380",
+    tickets: "https://redtickets.uy/evento/JUAMPI-GONZALEZ--OVEJA-NEGRA--PUNTA-DEL-ESTE/34619/", price: "Desde $ 1.180",
     geo: [-34.92468, -54.94564],
     photo: "juampi-gonzalez-oveja-negra.webp"
   },
@@ -1805,7 +1805,7 @@ const EV = [
     cat: "Teatro y humor", date: "2027-01-17", time: "21:00",
     place: "Cine Teatro Cantegril, Punta del Este",
     desc: "Comedia con Rodrigo Suárez, que se sube por primera vez a las tablas.",
-    tickets: "https://redtickets.uy/evento/RODRI-SUAREZ--UNA-MADRE-INSOPORTABLE--PUNTA-DEL-ESTE/35078/", price: "Desde $ 980",
+    tickets: "https://redtickets.uy/evento/RODRI-SUAREZ--UNA-MADRE-INSOPORTABLE--PUNTA-DEL-ESTE/35078/", price: "Desde $ 990",
     geo: [-34.92468, -54.94564],
     photo: "rodri-suarez-una-madre-insoportable.webp"
   },
@@ -2027,7 +2027,7 @@ const EV = [
     cat: "Teatro y humor", date: "2027-01-24", time: "17:30",
     place: "Cine Teatro Cantegril, Punta del Este",
     desc: "Show en vivo para toda la familia: los superhéroes enfrentan al Doctor Doom con la ayuda de los chicos.",
-    tickets: "https://redtickets.uy/evento/VENGADORES-DOOMS-TOUR--SHOW-EN-VIVO--PUNTA-DEL-ESTE/35722/", price: "Desde $ 880",
+    tickets: "https://redtickets.uy/evento/VENGADORES-DOOMS-TOUR--SHOW-EN-VIVO--PUNTA-DEL-ESTE/35722/", price: "Desde $ 789",
     geo: [-34.92468, -54.94564],
     photo: "vengadores-dooms-tour.webp"
   },
@@ -2125,7 +2125,7 @@ const EV = [
     cat: "Teatro y humor", date: "2027-01-29", time: "21:00",
     place: "Cine Teatro Cantegril, Punta del Este",
     desc: "El primer unipersonal de stand up de Dan Tumburús: familia, maternidad, terapia y vínculos.",
-    tickets: "https://redtickets.uy/evento/Dan-TURBURUS--ESTOY-BIEN-Gracias/35721/", price: "Desde $ 1.100",
+    tickets: "https://redtickets.uy/evento/Dan-TURBURUS--ESTOY-BIEN-Gracias/35721/", price: "Desde $ 990",
     geo: [-34.92468, -54.94564],
     photo: "dan-tumburus-estoy-bien-gracias.webp"
   },
