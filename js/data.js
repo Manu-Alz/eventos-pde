@@ -509,7 +509,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-02", time: "23:00",
     place: "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, La Barra",
     desc: "Bonaire vuelve a Aguaverde Wine Lodge con Pabels, Dobao, Juna, Pato Mallet, Loïc, Signo, Rockets e Isabella. Para mayores de 23.",
-    tickets: "https://venti.live/evento/bonaire-punta-del-este-2027", price: "Desde USD 115",
+    tickets: "https://venti.live/evento/bonaire-punta-del-este-2027", price: "Desde USD 130",
     photo: "bonaire-aguaverde.webp"
   },
   {
@@ -527,7 +527,7 @@ const EV = [
     cat: "Fiestas", date: "2027-01-06", time: "23:59",
     place: "Open Park, Punta del Este",
     desc: "La fiesta Bresh, nacida en Buenos Aires, llega a Open Park de la mano de Piano Piano. Entradas General y VIP (+23).",
-    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 60",
+    tickets: "https://app.entraste.com/events/bresh-pde", price: "Desde USD 90",
     photo: "bresh-open-park.webp"
   },
   {
@@ -594,7 +594,7 @@ const EV = [
     cat: "Fiestas", date: "2026-12-31", time: "16:00",
     place: "Puerto de Punta del Este",
     desc: "Fiesta en barco con 6 DJs, 2 pistas y canilla libre: sale del puerto a las 16:30, navega hasta la isla para ver el atardecer y vuelve a las 20:00. Hay dos fechas, el 31 de diciembre y el 1.º de enero. Para mayores de 18.",
-    tickets: "https://redtickets.uy/evento/ANO-NUEVO-EN-EL-MAR/34109/", price: "Desde USD 80",
+    tickets: "https://redtickets.uy/evento/ANO-NUEVO-EN-EL-MAR/34109/", price: "Desde USD 100",
     endDate: "2027-01-01",
     photo: "ano-nuevo-en-el-mar-puerto.webp"
   },
@@ -1513,7 +1513,7 @@ const EV = [
     cat: "Música en vivo", date: "2027-01-09", time: "20:00",
     place: "Ferona Club Social, calle Albatros, La Juanita",
     desc: "Fiesta de música al aire libre con Mono Roots, la banda de Emiliano Brancciari. Abre Slow Burnin.",
-    tickets: "https://venti.live/evento/mono-roots-slow-burnin", price: "Desde USD 15",
+    tickets: "https://venti.live/evento/mono-roots-slow-burnin", price: "Desde USD 20",
     photo: "mono-roots-slow-burnin.webp"   // foto genérica de Unsplash (licencia libre): cambiala por el póster oficial cuando lo tengas
   },
   {
